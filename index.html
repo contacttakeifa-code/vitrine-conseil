@@ -5,10 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Vitrine Conseil | Sites vitrines pour consultants en conseil de gestion</title>
 <meta name="description" content="Un site vitrine clair pour les consultants indépendants en conseil de gestion : projet cadré par écrit, réalisation contrôlée avant livraison.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icone.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400&family=Instrument+Sans:wght@400;600;700&display=swap">
 <link rel="stylesheet" href="style.css">
+<script>(function(){var t;try{t=localStorage.getItem("theme")}catch(e){}if(!t)t=matchMedia("(prefers-color-scheme: dark)").matches?"nuit":"jour";document.documentElement.dataset.theme=t})()</script>
 </head>
 <body>
 <nav><div class="dedans">
@@ -17,14 +20,15 @@
 <a class="lien" href="#contenu">Votre site</a>
 <a class="lien" href="#methode">Méthode</a>
 <a class="lien" href="#qui">Qui</a>
+<button type="button" class="theme" id="theme" aria-label="Passer au thème nuit">&#9790;</button>
 <a class="bouton" href="https://www.linkedin.com/in/aubin-amoussou-8525041a7/">M'écrire</a>
 </div></nav>
 
 <header id="haut"><div class="bloc heros">
 <div>
 <p class="sur monte">Sites vitrines pour consultants en gestion</p>
-<h1 class="monte">Un prospect tape votre nom. <em>Que trouve-t-il&nbsp;?</em></h1>
-<p class="chapo monte">Avant de vous appeler, il cherche à savoir ce que vous faites, pour qui, et s'il peut vous faire confiance. Nous construisons le site qui répond à ces trois questions.</p>
+<h1 class="monte">Votre site de consultant, <em>prêt à vous faire appeler.</em></h1>
+<p class="chapo monte">Un prospect tape votre nom. Avant de vous appeler, il cherche à savoir ce que vous faites, pour qui, et s'il peut vous faire confiance. Nous construisons le site qui répond à ces trois questions.</p>
 <div class="monte">
 <a class="bouton" href="#diagnostic">Tester mon site en 1 minute</a>
 <a class="bouton clair" href="https://www.linkedin.com/in/aubin-amoussou-8525041a7/">Parler de mon projet</a>
@@ -32,13 +36,13 @@
 </div>
 <div class="scene monte">
 <div class="bascule" role="group" aria-label="Comparer deux versions">
-<button type="button" aria-pressed="true" data-vue="avant">Ce qu'on voit souvent</button>
-<button type="button" aria-pressed="false" data-vue="apres">Ce qu'on construit</button>
+<button type="button" aria-pressed="false" data-vue="avant">Ce qu'on voit souvent</button>
+<button type="button" aria-pressed="true" data-vue="apres">Ce qu'on construit</button>
 </div>
 <div class="fenetre">
 <div class="barre"><b></b><b></b><b></b><span>cabinet-exemple.fr</span></div>
 <div class="page">
-<div class="vue avant" data-nom="avant">
+<div class="vue avant" data-nom="avant" hidden>
 <h4>Bienvenue</h4>
 <span class="note">bienvenue chez qui, pour quoi faire ?</span>
 <p class="flou">Notre cabinet vous accompagne avec des solutions globales et sur mesure au service de votre performance.</p>
@@ -48,10 +52,12 @@
 <p class="flou">© 2021</p>
 <span class="note">le cabinet existe-t-il encore ?</span>
 </div>
-<div class="vue apres" data-nom="apres" hidden>
+<div class="vue apres" data-nom="apres">
+<span class="logo"><svg viewBox="0 0 40 40" aria-hidden="true" fill="currentColor"><path d="M4 34L20 6l16 28h-9l-7-13-7 13z"/></svg>Atlas Cap</span>
+<img class="visuel" src="images/entete.jpg" width="1200" height="675" alt="Consultante souriante devant son ordinateur, exemple de photo d'en-tête">
 <p class="sur">Camille Exemple, conseil de gestion</p>
-<h4>Dirigeants de PME : sachez chaque mois où part votre marge.</h4>
-<p>Tableaux de bord, coûts de revient, trésorerie. Un interlocuteur unique.</p>
+<h4>Dirigeants de PME : une équipe qui avance sans tout attendre de vous.</h4>
+<p>Organisation, management, pilotage. Un seul interlocuteur.</p>
 <span class="cta">Prendre 20 minutes ensemble</span>
 <div class="trois">
 <div><strong>Mon offre</strong>Trois missions, décrites simplement.</div>
@@ -61,9 +67,15 @@
 </div>
 </div>
 </div>
-<p class="legende">Exemple fictif, dessiné pour la démonstration.</p>
+<p class="legende">Maquette de démonstration.</p>
 </div>
 </div></header>
+
+<section class="logos" aria-label="Identités dessinées pour nos maquettes"><div class="bloc">
+<p class="sur">Une identité soignée, voilà ce que ça donne</p>
+<div class="rang"><span class="logo"><svg viewBox="0 0 40 40" aria-hidden="true" fill="currentColor"><path d="M4 34L20 6l16 28h-9l-7-13-7 13z"/></svg>Atlas Cap</span><span class="logo"><svg viewBox="0 0 40 40" aria-hidden="true" fill="currentColor"><circle cx="20" cy="20" r="15" fill="none" stroke="currentColor" stroke-width="5"/><path d="M20 9l6 17-6-4-6 4z"/></svg>Nordé Conseil</span><span class="logo"><svg viewBox="0 0 40 40" aria-hidden="true" fill="currentColor"><path d="M6 34V6h8v11L25 6h11L22 20l14 14H25L14 23v11z"/></svg>Kora Stratégie</span><span class="logo"><svg viewBox="0 0 40 40" aria-hidden="true" fill="currentColor"><path d="M4 34v-8h11v-9h11V8h11v26z"/></svg>Palier & Co</span><span class="logo"><svg viewBox="0 0 40 40" aria-hidden="true" fill="currentColor"><circle cx="14" cy="20" r="10" fill="none" stroke="currentColor" stroke-width="5"/><circle cx="26" cy="20" r="10" fill="none" stroke="currentColor" stroke-width="5"/></svg>Liénaïa</span></div>
+<p class="legende">Identités dessinées pour nos maquettes de démonstration.</p>
+</div></section>
 
 <section class="bande" id="diagnostic"><div class="bloc">
 <p class="sur">Diagnostic gratuit, sans inscription</p>
@@ -96,6 +108,19 @@
 <figcaption><p class="main">Avant livraison, chaque page passe au crayon rouge.</p></figcaption>
 </figure>
 
+<section id="projetez"><div class="bloc">
+<p class="sur">Projetez-vous</p>
+<h2>Trois moments où votre site travaille pour vous</h2>
+<div class="situations"><article class="situation revele"><img src="images/prospect.jpg" width="1200" height="675" loading="lazy" alt="Homme regardant attentivement son téléphone le soir dans son arrière-boutique"><h3>Ce soir, un dirigeant vous cherche</h3><p>Il a votre nom et son téléphone. En quelques secondes, il voit ce que vous faites, pour qui, et comment vous joindre.</p></article><article class="situation revele"><img src="images/recommande.jpg" width="1200" height="675" loading="lazy" alt="Une femme montre son téléphone à un collègue à la terrasse d'un café"><h3>Un ancien client parle de vous</h3><p>Au lieu d'expliquer pendant dix minutes, il envoie votre adresse. Votre travail se présente tout seul.</p></article><article class="situation revele"><img src="images/rendezvous.jpg" width="1200" height="675" loading="lazy" alt="Consultant serrant la main d'une cliente au-dessus d'une table de réunion"><h3>Le premier rendez-vous commence mieux</h3><p>La personne a lu votre méthode avant de venir. Vous parlez de son problème, pas de votre présentation.</p></article></div>
+</div></section>
+
+<section id="exemples"><div class="bloc">
+<p class="sur">Exemples</p>
+<h2>Et le vôtre, il ressemblerait à quoi&nbsp;?</h2>
+<p>Trois maquettes de démonstration, trois spécialités, trois styles.</p>
+<div class="maquettes"><article class="maquette revele" style="--teinte:#1F3A5F"><span class="logo"><svg viewBox="0 0 40 40" aria-hidden="true" fill="currentColor"><circle cx="20" cy="20" r="15" fill="none" stroke="currentColor" stroke-width="5"/><path d="M20 9l6 17-6-4-6 4z"/></svg>Nordé Conseil</span><h3>Restaurants et hôtels : un service qui tient les soirs de pointe.</h3><span class="faux-bouton">Prendre rendez-vous</span></article><article class="maquette revele" style="--teinte:#7A2E22"><span class="logo"><svg viewBox="0 0 40 40" aria-hidden="true" fill="currentColor"><path d="M6 34V6h8v11L25 6h11L22 20l14 14H25L14 23v11z"/></svg>Kora Stratégie</span><h3>Jeunes entreprises : un plan d'action clair pour les six prochains mois.</h3><span class="faux-bouton">Prendre rendez-vous</span></article><article class="maquette revele" style="--teinte:#2F5445"><span class="logo"><svg viewBox="0 0 40 40" aria-hidden="true" fill="currentColor"><path d="M4 34v-8h11v-9h11V8h11v26z"/></svg>Palier & Co</span><h3>PME familiales : préparer la relève sans bloquer l'activité.</h3><span class="faux-bouton">Prendre rendez-vous</span></article></div>
+</div></section>
+
 <section id="contenu"><div class="bloc">
 <p class="sur">Votre site</p>
 <h2>Cinq pièces, chacune répond à une question du visiteur</h2>
@@ -124,10 +149,16 @@
 <div class="revele">
 <p class="sur">Qui vous accompagne</p>
 <h2>Aubin Amoussou, fondateur</h2>
-<p class="chapo">Licence professionnelle en comptabilité, contrôle et audit. Un site de consultant en gestion se cadre mieux quand on parle la langue de la gestion.</p>
+<p class="chapo">Je cadre votre site avec vous : ce que vous faites, pour qui, et ce qui doit donner envie de vous appeler.</p>
 <p>Vitrine Conseil se lance&nbsp;: pas de grande équipe ni de longue liste de clients à afficher. Un interlocuteur, un cadrage écrit, un contrôle avant livraison.</p>
 <p class="main">Vous jugez sur le travail, pas sur les promesses.</p>
 </div>
+</div></section>
+
+<section id="questions"><div class="bloc fiche">
+<p class="sur">Questions</p>
+<h2>Avant de vous lancer</h2>
+<details><summary>Et si la version ne me convient pas ?</summary><p>Vous la relisez avant toute mise en ligne et vous dites ce qui doit changer.</p></details><details><summary>Combien de temps cela prend-il ?</summary><p>Le délai est écrit dans le cadrage, avant que le travail commence.</p></details><details><summary>Je ne sais pas quoi écrire.</summary><p>Le cadrage liste les textes à fournir, page par page. Vous savez quoi préparer.</p></details><details><summary>Comment savoir à quoi je m'engage ?</summary><p>Pages, textes, délai et prix sont écrits. Rien ne démarre sans votre accord.</p></details>
 </div></section>
 
 <section class="bande fin"><div class="bloc">
@@ -159,5 +190,8 @@ const vu=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.targ
 document.querySelectorAll('.revele').forEach(el=>vu.observe(el));
 }else document.querySelectorAll('.revele').forEach(el=>el.classList.add('vu'));
 </script>
+<script>(function(){var b=document.getElementById("theme"),r=document.documentElement;
+function maj(){var n=r.dataset.theme==="nuit";b.textContent=n?"\u2600":"\u263E";b.setAttribute("aria-label",n?"Passer au thème jour":"Passer au thème nuit")}
+b.addEventListener("click",function(){r.dataset.theme=r.dataset.theme==="nuit"?"jour":"nuit";try{localStorage.setItem("theme",r.dataset.theme)}catch(e){}maj()});maj()})()</script>
 </body>
 </html>

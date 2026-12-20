@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Questionnaire (5 min) | Vitrine Conseil</title><meta name="description" content="Décrivez votre activité en quelques questions. Sans engagement, réponse sous 48 h.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="polices.css">
+<link rel="stylesheet" href="style.css">
+<style>.quest label{display:block;font-weight:600;margin:0 0 6px}.quest input,.quest textarea{width:100%;box-sizing:border-box;font:1rem var(--texte);color:var(--encre);background:var(--blanc);border:1.5px solid var(--encre);padding:10px}.quest .miel{position:absolute;left:-9999px}.quest button{cursor:pointer}</style></head><body>
+<main><div class="bloc fiche"><p><a class="lien" href="index.html">Retour au site</a></p>
+<h1>Votre projet en 5 minutes</h1>
+<p>Les champs marqués « facultatif » peuvent rester vides.</p>
+<noscript><p>Ce formulaire a besoin de JavaScript. Écrivez-nous : contact.takeifa@gmail.com</p></noscript>
+<form class="quest" novalidate>
+<p><label for="nom">Prénom et nom</label><input id="nom" name="nom" autocomplete="name" maxlength="200" required></p>
+<p><label for="email">E-mail</label><input id="email" name="email" type="email" autocomplete="email" maxlength="200" required></p>
+<p><label for="site">Adresse de votre site actuel (facultatif)</label><input id="site" name="site" maxlength="300"></p>
+<p><label for="activite">Votre activité en deux phrases, et votre spécialité</label><textarea id="activite" name="activite" rows="2" maxlength="2000" required></textarea></p>
+<p><label for="clients">Vos clients types (secteur, taille)</label><textarea id="clients" name="clients" rows="2" maxlength="2000" required></textarea></p>
+<p><label for="acquisition">Comment les nouveaux clients vous trouvent-ils aujourd'hui ? (facultatif)</label><textarea id="acquisition" name="acquisition" rows="2" maxlength="2000"></textarea></p>
+<p><label for="google">Que trouve un prospect en tapant votre nom sur Google ? (facultatif)</label><textarea id="google" name="google" rows="2" maxlength="2000"></textarea></p>
+<p><label for="gene">Qu'est-ce qui vous gêne dans votre présence en ligne ?</label><textarea id="gene" name="gene" rows="2" maxlength="2000" required></textarea></p>
+<p><label for="credibilite">Un prospect vous a-t-il déjà trouvé pas assez crédible ? (facultatif)</label><textarea id="credibilite" name="credibilite" rows="2" maxlength="2000"></textarea></p>
+<p><label for="reussite">Dans 6 mois, qu'est-ce qui montrerait que le site a servi ? (facultatif)</label><textarea id="reussite" name="reussite" rows="2" maxlength="2000"></textarea></p>
+<p><label for="missions">Combien de nouvelles missions visez-vous par mois ? (facultatif)</label><textarea id="missions" name="missions" rows="2" maxlength="2000"></textarea></p>
+<p><label for="decision">Qui d'autre participe à la décision ? (facultatif)</label><textarea id="decision" name="decision" rows="2" maxlength="2000"></textarea></p>
+<p><label for="date">Pour quand voulez-vous le site en ligne ? (facultatif)</label><textarea id="date" name="date" rows="2" maxlength="2000"></textarea></p>
+<p><label for="budget">Votre budget (facultatif)</label><textarea id="budget" name="budget" rows="2" maxlength="2000"></textarea></p>
+<p class="miel" aria-hidden="true"><label for="site_web">Ne pas remplir</label><input id="site_web" name="site_web" tabindex="-1" autocomplete="off"></p>
+<p><button class="bouton" type="submit">Envoyer mes réponses</button></p>
+<p class="rassure">Sans engagement · Réponse sous 48 h · 100 % à distance</p>
+<p role="status" id="etat" hidden></p>
+<p>Vos réponses nous parviennent par e-mail au moyen des services de Google. <a class="lien" href="mentions.html">Données personnelles</a></p>
+</form>
+<div id="merci" role="status" hidden><h2>Merci, vos réponses sont envoyées</h2><p>Réponse sous 48 h. Vous préférez en parler de vive voix ? <a class="lien" href="https://calendly.com/contact-takeifa/appel-decouverte" target="_blank" rel="noopener">Réservez 20 minutes</a></p></div>
+</div></main>
+<script src="projet.js"></script>
+<script data-goatcounter="https://aubin.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body></html>

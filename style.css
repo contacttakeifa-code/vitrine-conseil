@@ -257,8 +257,16 @@ body{padding-bottom:84px}
 .collage{margin:24px 0}.collage img{width:100%;height:auto;display:block;border:2px solid var(--encre,#0F2433)}.collage figcaption{font-size:.9rem;margin-top:8px}
 .trois-etapes h3 em{color:#C0392B;font-style:normal}
 .bulle{position:fixed;right:14px;bottom:14px;z-index:40;background:#0F2433;color:#F4F0E6;border:2px solid #F4F0E6;border-radius:40px;padding:10px 16px;font-weight:600;font-size:.9rem;text-decoration:none}
-@media(max-width:860px){.bulle{bottom:84px}}
-@media(max-width:860px){.bulle{font-size:0;width:44px;height:44px;padding:0;display:grid;place-items:center}.bulle::after{content:"?";font-size:1.2rem}}
+/* Bulle : jamais sur du texte. Mobile = dans la barre du bas, a cote du bouton. */
+@media(max-width:1399px){.bulle{font-size:0;width:48px;height:48px;padding:0;display:grid;place-items:center}.bulle::after{content:"?";font-size:1.25rem}}
+@media(min-width:861px) and (max-width:1240px){.bloc{padding-inline:72px}}
+@media(max-width:860px){
+body{padding-bottom:76px}
+body.barre-vue::after{content:"";position:fixed;left:0;right:0;bottom:0;height:72px;background:var(--papier);border-top:1.5px solid var(--encre);z-index:29}
+:root[data-theme] .bouton.barre-appel{left:12px;right:70px;bottom:12px;height:48px;padding-block:0;padding-inline:8px;display:flex;align-items:center;justify-content:center;box-shadow:none;font-size:.88rem;line-height:1.15}
+.bulle{right:12px;bottom:12px;border-color:var(--encre)}
+}
+@media print{body.barre-vue::after{display:none}.bulle{display:none}}
 
 /* ---- site_v3 ---- */
 .heros3{grid-template-columns:1fr 1.1fr}
@@ -295,7 +303,7 @@ body{padding-bottom:84px}
 #questions .numeros summary::after{margin-left:auto}
 .fin .grand{font:600 1.35rem var(--titre)}
 @media(max-width:860px){.heros3{grid-template-columns:1fr;gap:24px}.duo2,.etapes4{grid-template-columns:1fr}.pieces.trio .piece:nth-child(n),.pieces.duo3 .piece:nth-child(n){grid-column:span 6}
-.bulle{font-size:.82rem;width:auto;height:auto;padding:10px 14px;display:block}.bulle::after{content:none}}
+}
 /* Mini-messagerie */
 button.bulle{font-family:var(--texte);line-height:1.6;cursor:pointer}
 .messagerie{position:fixed;right:14px;bottom:70px;z-index:45;width:min(360px,calc(100vw - 28px));max-height:calc(100dvh - 90px);overflow:auto;background:var(--blanc);color:var(--encre);border:1.5px solid var(--encre);box-shadow:8px 8px 0 var(--sauge)}
@@ -312,7 +320,7 @@ button.bulle{font-family:var(--texte);line-height:1.6;cursor:pointer}
 .msg-etat[data-ok=non]{color:var(--rouge)}
 .msg-mention{font-size:.75rem;margin:10px 0 0;line-height:1.4}
 .msg-mention a{color:inherit}
-@media(max-width:860px){.messagerie{bottom:136px;max-height:calc(100dvh - 150px)}}
+@media(max-width:860px){.messagerie{bottom:80px;max-height:calc(100dvh - 96px)}}
 /* Menu tiroir mobile, bouton fixe du bas */
 .menu,.tiroir-fermer{width:44px;height:44px;flex:none;border:1.5px solid var(--encre);background:transparent;color:var(--encre);cursor:pointer}
 .menu{display:none;border-radius:8px;padding:0 10px}
@@ -336,8 +344,8 @@ nav .marque{margin-right:auto;white-space:nowrap}
 .bouton{padding-left:14px;padding-right:14px;font-size:clamp(.84rem,3.9vw,1rem)}
 :root[data-theme] .bouton.barre-appel{visibility:hidden}
 :root[data-theme] body.barre-vue .bouton.barre-appel{visibility:visible}
-body .bulle{bottom:14px}
-body.barre-vue .bulle{bottom:88px}
+body:not(.barre-vue) .bulle{display:none}
+body.barre-vue .bulle{bottom:12px}
 }
 
 /* Contrôle qualité 20/12 : bouton d'appel sur une seule ligne */

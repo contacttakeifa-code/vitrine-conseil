@@ -1,5 +1,5 @@
 /* Mini-messagerie « Une question ? ». Envoi vers Google Apps Script (kit_interactif/apps_script.gs). */
-window.ENVOI_URL = window.ENVOI_URL || ""; /* adresse /exec : tant qu'elle est vide, RIEN n'est envoye */
+window.ENVOI_URL = window.ENVOI_URL || "https://script.google.com/macros/s/AKfycbxPhTgSCdsrndFelXd6KTIf7JS6liiERa3panesydVfHqV0vFfcSP9dN3WZ7Xj1jMUWpg/exec";
 (function () {
   "use strict";
   var bulle = document.getElementById("question"), boite = document.getElementById("messagerie");
@@ -38,6 +38,11 @@ window.ENVOI_URL = window.ENVOI_URL || ""; /* adresse /exec : tant qu'elle est v
         if (!r.ok) throw new Error();
         form.hidden = true; etat.hidden = true; boite.querySelector(".msg-merci").hidden = false;
       })
-      .catch(function () { envoyer.disabled = false; dire("L'envoi n'a pas abouti. Votre message reste affiché : réessayez.", false); });
+      .catch(function () {
+        envoyer.disabled = false; dire("L'envoi n'a pas abouti. Votre message reste affiché : réessayez ou ", false);
+        var lien = document.createElement("a"); /* secours seulement */
+        lien.href = "mailto:contact.takeifa@gmail.com?subject=Une%20question&body=" + encodeURIComponent(m.value.trim());
+        lien.textContent = "écrivez-nous par e-mail"; etat.appendChild(lien); etat.appendChild(document.createTextNode("."));
+      });
   });
 })();

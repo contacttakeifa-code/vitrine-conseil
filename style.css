@@ -296,3 +296,52 @@ body{padding-bottom:84px}
 .fin .grand{font:600 1.35rem var(--titre)}
 @media(max-width:860px){.heros3{grid-template-columns:1fr;gap:24px}.duo2,.etapes4{grid-template-columns:1fr}.pieces.trio .piece:nth-child(n),.pieces.duo3 .piece:nth-child(n){grid-column:span 6}
 .bulle{font-size:.82rem;width:auto;height:auto;padding:10px 14px;display:block}.bulle::after{content:none}}
+/* Mini-messagerie */
+button.bulle{font-family:var(--texte);line-height:1.6;cursor:pointer}
+.messagerie{position:fixed;right:14px;bottom:70px;z-index:45;width:min(360px,calc(100vw - 28px));max-height:calc(100dvh - 90px);overflow:auto;background:var(--blanc);color:var(--encre);border:1.5px solid var(--encre);box-shadow:8px 8px 0 var(--sauge)}
+.messagerie[hidden],.messagerie [hidden]{display:none}
+.msg-tete{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 14px;border-bottom:1.5px solid var(--encre);font-weight:600}
+.msg-fermer{width:44px;height:44px;flex:none;border:0;background:transparent;color:inherit;font-size:1.5rem;cursor:pointer}
+.msg-corps{padding:14px}
+.msg-bulle{background:var(--papier);border:1px solid var(--encre);border-radius:14px 14px 14px 2px;padding:10px 14px;margin:0 0 12px}
+.messagerie label{display:block;font-weight:600;font-size:.9rem;margin:8px 0 2px}
+.messagerie input,.messagerie textarea{width:100%;box-sizing:border-box;font:1rem var(--texte);color:var(--encre);background:var(--blanc);border:1.5px solid var(--encre);padding:9px 10px}
+.messagerie .msg-miel{position:absolute;left:-9999px}
+.messagerie .bouton{width:100%;margin:12px 0 0;box-shadow:none}
+.msg-etat{margin:10px 0 0;font-weight:600}
+.msg-etat[data-ok=non]{color:var(--rouge)}
+.msg-mention{font-size:.75rem;margin:10px 0 0;line-height:1.4}
+.msg-mention a{color:inherit}
+@media(max-width:860px){.messagerie{bottom:136px;max-height:calc(100dvh - 150px)}}
+/* Menu tiroir mobile, bouton fixe du bas */
+.menu,.tiroir-fermer{width:44px;height:44px;flex:none;border:1.5px solid var(--encre);background:transparent;color:var(--encre);cursor:pointer}
+.menu{display:none;border-radius:8px;padding:0 10px}
+.menu span,.menu span::before,.menu span::after{display:block;height:2px;background:currentColor}
+.menu span{position:relative}
+.menu span::before,.menu span::after{content:"";position:absolute;left:0;right:0}
+.menu span::before{top:-7px}.menu span::after{top:7px}
+.tiroir{position:fixed;inset:0 0 0 auto;margin:0;padding:0;border:0;width:min(300px,82vw);height:100dvh;max-height:100dvh;background:var(--papier);color:var(--encre)}
+.tiroir::backdrop{background:#0f2433a6}
+.tiroir[open]{animation:tiroir .2s ease-out}
+@keyframes tiroir{from{transform:translateX(100%)}}
+@media(prefers-reduced-motion:reduce){.tiroir[open]{animation:none}}
+.tiroir-fond{display:flex;flex-direction:column;gap:4px;padding:14px 20px;min-height:100%;box-sizing:border-box}
+.tiroir-fermer{align-self:flex-end;font-size:1.6rem;border-radius:8px}
+.tiroir a:not(.bouton){padding:13px 0;border-bottom:1px solid var(--encre);font-weight:600;text-decoration:none;color:inherit}
+.tiroir .bouton{margin:18px 0 0;text-align:center;white-space:nowrap}
+@media(max-width:860px){
+.menu{display:block}
+nav .dedans{gap:10px;padding:10px 14px}
+nav .marque{margin-right:auto;white-space:nowrap}
+.bouton{padding-left:14px;padding-right:14px;font-size:clamp(.84rem,3.9vw,1rem)}
+:root[data-theme] .bouton.barre-appel{visibility:hidden}
+:root[data-theme] body.barre-vue .bouton.barre-appel{visibility:visible}
+body .bulle{bottom:14px}
+body.barre-vue .bulle{bottom:88px}
+}
+
+/* Contrôle qualité 20/12 : bouton d'appel sur une seule ligne */
+.piece .bouton,.appel-ligne .bouton{white-space:nowrap;padding-left:12px;padding-right:12px;font-size:clamp(.8rem,3.7vw,.92rem)}
+/* Contrôle qualité 20/12 : menu du haut sans débordement entre 861 et 960 px */
+@media (min-width:861px) and (max-width:960px){nav .dedans{gap:14px;padding:12px 16px}nav a.lien{font-size:.86rem}nav .bouton{padding:9px 12px;font-size:.86rem}}
+@media (min-width:800px) and (max-width:960px){#formules .pieces .piece:nth-child(n){grid-column:span 6}}

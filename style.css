@@ -187,3 +187,36 @@ nav a.lien{display:none}
 .portrait img{transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
 .portrait:hover img{transform:scale(1.04)}
 @media(prefers-reduced-motion:reduce){.logos .piste{animation:none;flex-wrap:wrap;width:auto;justify-content:center}.logos .piste .rang[aria-hidden]{display:none}.logos .defile{-webkit-mask-image:none;mask-image:none}}
+
+@media(min-width:800px){#formules .pieces .piece:nth-child(n){grid-column:span 2}}
+
+/* === Consigne vitrine 20/12 === */
+.avalider{display:inline-block;font:700 .62rem/1.4 var(--texte);letter-spacing:.06em;background:#FFE08A;color:#2b2100;padding:1px 6px;border:1px solid #2b2100;vertical-align:middle;white-space:nowrap}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+a.faux-bouton{text-decoration:none}
+a.faux-bouton:hover{text-decoration:underline}
+.piece ul,.recus{padding-left:1.1em}
+.recus{margin-top:28px;columns:2;column-gap:40px}
+.recus li{break-inside:avoid;margin-bottom:6px}
+.tableau{overflow-x:auto;margin-top:28px;border:1.5px solid var(--encre);background:var(--blanc)}
+.tableau table{border-collapse:collapse;width:100%;min-width:680px;font-size:.92rem}
+.tableau th,.tableau td{padding:12px 14px;border-bottom:1px solid var(--trait);text-align:left;vertical-align:top}
+.tableau .nous{background:color-mix(in srgb,var(--sauge) 30%,transparent);font-weight:600}
+footer a,.fin p a{color:inherit;overflow-wrap:anywhere}
+.barre-appel{display:none}
+section[id]{scroll-margin-top:72px}
+:root[data-theme] .bouton.barre-appel{margin:0}
+@media(max-width:860px){
+.recus{columns:1}
+nav .bouton{display:none}
+body{padding-bottom:84px}
+:root[data-theme] .bouton.barre-appel{display:block;position:fixed;left:12px;right:12px;bottom:12px;z-index:30;text-align:center;box-shadow:0 0 0 3px var(--papier)}
+}
+@media print{.barre-appel{display:none!important}}
+@media(max-width:640px){
+.tableau table{min-width:0}
+.tableau thead{display:none}
+.tableau tr,.tableau th,.tableau td{display:block}
+.tableau th{background:var(--encre);color:var(--blanc);border:0}
+.tableau td::before{content:attr(data-col);display:block;font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;opacity:.65}
+}

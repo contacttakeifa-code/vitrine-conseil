@@ -12,7 +12,7 @@
 <meta property="og:type" content="website">
 <meta property="og:locale" content="fr_FR">
 <meta property="og:title" content="Le site vitrine des consultants en gestion | Vitrine Conseil">
-<meta property="og:description" content="Textes rédigés, version téléphone, périmètre et prix écrits avant le démarrage. Trois formules de 550 à 1 200 €.">
+<meta property="og:description" content="Textes rédigés, version téléphone, périmètre et prix écrits avant le démarrage. Trois formules de 550 à 1 200 € HT.">
 <meta property="og:url" content="https://contacttakeifa-code.github.io/vitrine-conseil/">
 <meta property="og:image" content="https://contacttakeifa-code.github.io/vitrine-conseil/apercu.jpg">
 <meta property="og:image:width" content="1200">
@@ -24,26 +24,123 @@
 <nav><div class="dedans">
 <a class="marque" href="#haut"><i></i>Vitrine Conseil</a>
 <a class="lien" href="#exemples">Exemples</a>
-<a class="lien" href="#methode">Méthode</a>
+<a class="lien" href="#comment">Méthode</a>
 <a class="lien" href="#formules">Tarifs</a>
 <a class="lien" href="#qui">À propos</a>
 <button type="button" class="theme" id="theme" aria-label="Passer au thème nuit">&#9790;</button>
-<a class="bouton" href="#appel">Réserver un appel</a>
+<a class="bouton" href="#appel">Réserver mon appel de 20 minutes</a>
 </div></nav>
 
-<header id="haut"><div class="bloc heros">
+<header id="haut"><div class="bloc heros heros3">
 <div>
-<p class="sur monte">Sites vitrines pour consultants en gestion</p>
-<h1 class="monte">Le site vitrine des consultants en gestion, <em>en ligne en 10 jours ouvrés.</em></h1>
-<p class="monte"><small>À réception de vos contenus et validations.</small></p>
-<p class="chapo monte">Votre offre, votre parcours, votre méthode et un bouton pour vous appeler. Vous répondez à un questionnaire, les textes sont rédigés à partir de vos réponses, vous relisez avant la mise en ligne.</p>
+<p class="pastille monte"><a href="#diagnostic">Diagnostic gratuit · 10 contrôles</a></p>
+<h1 class="monte">Vos prospects <span style="white-space:nowrap"><em>comprennent</em>-ils</span> votre site ?</h1>
+<p class="chapo monte">Sites vitrines pour consultants en gestion : textes rédigés, vous validez tout.</p>
 <div class="monte">
-<a class="bouton" href="#appel">Réserver un appel de 20 minutes</a>
-<a class="bouton clair" href="#diagnostic">Tester mon site en 1 minute</a>
+<a class="bouton" href="#appel">Réserver mon appel de 20 minutes</a>
+<p class="rassure">Sans engagement · Réponse sous 48 h · 100 % à distance</p>
 </div>
-<!-- PREUVE : emplacement réservé sous le bouton principal. Un vrai témoignage (nom, photo, date, accord écrit) ou rien. -->
+<!-- PREUVE : un vrai témoignage (nom, photo, date, accord écrit) ou rien. -->
 </div>
-<div class="scene monte">
+<div class="film monte" id="video">
+<!-- EMPLACEMENT VIDÉO (point 17) : remplacer seulement les fichiers de videos/ quand la nouvelle vidéo est prête. -->
+<video id="film" muted loop playsinline preload="none" aria-label="Présentation animée de Vitrine Conseil, textes à l'écran, musique seule" style="display:block;width:100%;height:auto;border:2px solid #0F2433;border-radius:6px;background:#F4F0E6"></video>
+<button type="button" id="son" aria-pressed="false" style="display:block;margin:12px auto 0;min-height:44px;padding:10px 20px;font:inherit;font-weight:600;background:#F4F0E6;color:#0F2433;border:2px solid #0F2433;border-radius:6px;cursor:pointer">Activer le son</button>
+</div>
+</div></header>
+<script>
+(()=>{const v=document.getElementById('film'),b=document.getElementById('son');
+if(matchMedia('(max-width:700px)').matches){v.width=720;v.height=900;v.poster='videos/affiche_mobile.jpg';v.src='videos/presentation_mobile.mp4';}else{v.width=1280;v.height=720;v.poster='videos/affiche.jpg';v.src='videos/presentation.mp4';}
+const calme=matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(calme||!('IntersectionObserver' in window)){v.controls=true;v.preload='metadata';}
+else new IntersectionObserver(es=>es.forEach(e=>{e.isIntersecting?v.play().catch(()=>{v.controls=true}):v.pause()}),{threshold:.35}).observe(v);
+b.addEventListener('click',()=>{v.muted=!v.muted;b.textContent=v.muted?'Activer le son':'Couper le son';b.setAttribute('aria-pressed',String(!v.muted));if(!v.muted){v.currentTime=0;v.play().catch(()=>{v.controls=true})}});})();
+</script>
+<section id="raison"><div class="bloc">
+<p class="sur">Vous reconnaissez-vous ?</p>
+<h2>Vous êtes ici pour une bonne raison</h2>
+<div class="pieces trio">
+<article class="piece"><h3>Le site ne dit pas qui vous aidez</h3><p>On lit « accompagnement » et « performance », pas le problème que vous réglez.</p></article>
+<article class="piece"><h3>Le contact se cherche</h3><p>La personne intéressée doit fouiller la page pour savoir comment vous joindre.</p></article>
+<article class="piece"><h3>Vous hésitez à donner l'adresse</h3><p>La page a vieilli, ou elle n'a jamais été terminée entre deux missions.</p></article>
+</div>
+<div class="duo2">
+<div class="bloc-ps"><h3>Le problème</h3><p>Votre métier se comprend quand vous l'expliquez de vive voix. Votre page, elle, parle à votre place et reste vague.</p></div>
+<div class="bloc-ps solution"><h3>La solution</h3><p>Un site vitrine qui dit ce que vous faites, pour qui, et comment prendre rendez-vous. Nous rédigeons les textes, vous validez tout.</p></div>
+</div>
+</div></section>
+
+<section class="bande" id="diagnostic"><div class="bloc">
+<p class="sur">Diagnostic gratuit, sans inscription</p>
+<h2>Testez votre site en 1 minute : dix contrôles</h2>
+<p>Ouvrez votre site à côté et cochez seulement ce qui est vrai. Vos réponses ne sont ni enregistrées ni envoyées.</p>
+<div class="diag">
+<ul class="liste">
+<li><label><input type="checkbox">En haut de page, on comprend ce que je fais et pour qui.</label></li>
+<li><label><input type="checkbox">Sans faire défiler, on voit comment me contacter.</label></li>
+<li><label><input type="checkbox">Mes preuves sont réelles : formation, missions, avis reçus.</label></li>
+<li><label><input type="checkbox">Un visiteur trouve une situation qui ressemble à la sienne.</label></li>
+<li><label><input type="checkbox">On peut m'écrire en deux clics au plus.</label></li>
+<li><label><input type="checkbox">Les paragraphes sont courts et la page respire.</label></li>
+<li><label><input type="checkbox">La page s'ouvre vite sur téléphone avec les données mobiles.</label></li>
+<li><label><input type="checkbox">Elle se lit sur téléphone sans zoomer.</label></li>
+<li><label><input type="checkbox">Le titre de l'onglet dit mon nom et mon métier.</label></li>
+<li><label><input type="checkbox">Dates, offres et liens sont à jour.</label></li>
+</ul>
+<div class="score" aria-live="polite">
+<output>0<small>/10</small></output>
+<div class="jauge"><i></i></div>
+<p id="verdict">Cochez les points que votre site respecte. Pas de site&nbsp;? Le score reste à zéro, et la liste vous sert de plan.</p>
+<p class="calcul">Calcul : 1 point par case cochée, total sur 10, sans pondération. 8 points ou plus : « convertit ». C'est un repère de lecture, pas une mesure de vos ventes.</p>
+<button type="button" class="bouton clair" id="fini">Voir mon verdict</button>
+<p class="petit"><a href="grille.html">Voir comment corriger chaque point</a></p>
+</div>
+</div>
+<div class="verdict-carte" id="carte" hidden tabindex="-1">
+<p class="note-carte"><strong id="carte-note">0</strong>/10</p>
+<h3 id="carte-titre">Votre site perd des rendez-vous</h3>
+<p id="carte-sous">Vos 3 corrections prioritaires :</p>
+<ol id="carte-liste"></ol>
+<a class="bouton" id="apres-diag" href="#appel">Réserver mon appel de 20 minutes</a>
+<p class="rassure">Sans engagement · Réponse sous 48 h · 100 % à distance</p>
+</div>
+</div></section>
+<section id="exemples"><div class="bloc">
+<p class="sur">Exemples</p>
+<h2>Trois exemples de sites pour consultants</h2>
+<p>Trois sites de démonstration complets, entreprises fictives. Ouvrez-les.</p>
+<figure class="collage"><img src="images/collage-demos.jpg" alt="Deux sites de démonstration sur ordinateur et un sur téléphone, entreprises fictives" width="1000" height="640" loading="lazy"><figcaption>Nos démonstrations (entreprises fictives), sur ordinateur et sur téléphone. Pages web en HTML et CSS.</figcaption></figure>
+<div class="maquettes"><article class="maquette revele" style="--teinte:#1F3A5F"><span class="logo"><svg viewBox="0 0 40 40" aria-hidden="true" fill="currentColor"><circle cx="20" cy="20" r="15" fill="none" stroke="currentColor" stroke-width="5"/><path d="M20 9l6 17-6-4-6 4z"/></svg>Nordé Conseil</span><h3>Restaurants et hôtels : un service qui tient les soirs de pointe.</h3><a class="faux-bouton" href="demo-norde.html">Ouvrir le site d'exemple<span class="sr"> Nordé Conseil</span></a><small>Maquette de démonstration</small></article><article class="maquette revele" style="--teinte:#7A2E22"><span class="logo"><svg viewBox="0 0 40 40" aria-hidden="true" fill="currentColor"><path d="M6 34V6h8v11L25 6h11L22 20l14 14H25L14 23v11z"/></svg>Kora Stratégie</span><h3>Jeunes entreprises : un plan d'action clair pour les six prochains mois.</h3><a class="faux-bouton" href="demo-kora.html">Ouvrir le site d'exemple<span class="sr"> Kora Stratégie</span></a><small>Maquette de démonstration</small></article><article class="maquette revele" style="--teinte:#2F5445"><span class="logo"><svg viewBox="0 0 40 40" aria-hidden="true" fill="currentColor"><path d="M4 34v-8h11v-9h11V8h11v26z"/></svg>Palier & Co</span><h3>PME familiales : préparer la relève sans bloquer l'activité.</h3><a class="faux-bouton" href="demo-palier.html">Ouvrir le site d'exemple<span class="sr"> Palier & Co</span></a><small>Maquette de démonstration</small></article></div>
+<div class="appel-ligne"><a class="bouton" href="#appel">Réserver mon appel de 20 minutes</a><p class="rassure">Sans engagement · Réponse sous 48 h · 100 % à distance</p></div>
+</div></section>
+<section class="preuves" aria-label="Ce que vous pouvez vérifier"><div class="bloc">
+<ul>
+<li><a href="#exemples">Trois sites de démonstration à ouvrir</a> (entreprises fictives)</li>
+<li>Périmètre et prix écrits avant le démarrage</li>
+<li>Vous relisez le site avant sa mise en ligne</li>
+<li>Un seul interlocuteur : le fondateur</li>
+<li>Première maquette refusée avant le développement : remboursement</li>
+</ul>
+</div></section>
+<section id="theorie"><div class="bloc">
+<p class="sur">Théorie et réalité</p>
+<h2>Votre site présente le cabinet, le prospect cherche sa réponse</h2>
+<div class="duo2">
+<div class="carte-fenetre"><div class="barre-f" aria-hidden="true"><b></b><b></b><b></b></div>
+<h3>Votre site en théorie : il présente le cabinet</h3>
+<ol><li>Il affiche le nom et le logo du cabinet.</li><li>Il liste vos domaines d'expertise.</li><li>Il donne une adresse de contact.</li></ol></div>
+<div class="carte-fenetre reel"><div class="barre-f" aria-hidden="true"><b></b><b></b><b></b></div>
+<h3>En réalité : le prospect peut partir en 5 secondes</h3>
+<ol><li>Il ne voit pas si vous traitez son problème.</li><li>Il ne sait pas à qui vous vous adressez.</li><li>Il ne trouve pas tout de suite comment prendre rendez-vous.</li></ol></div>
+</div>
+<div class="appel-ligne"><a class="bouton" href="#appel">Réserver mon appel de 20 minutes</a><p class="rassure">Sans engagement · Réponse sous 48 h · 100 % à distance</p></div>
+</div></section>
+
+<section id="avantapres"><div class="bloc">
+<p class="sur">Avant, après</p>
+<h2>Ce que votre site dit, avant et après</h2>
+<div class="pieces duo3"><article class="piece "><h3>Avant</h3><ul><li>Le site ne dit rien de précis sur votre métier.</li><li>Il n'invite pas à prendre rendez-vous.</li><li>Vous évitez d'en donner l'adresse.</li></ul></article><article class="piece apres-p"><h3>Après</h3><ul><li>Le haut de page dit ce que vous faites et pour qui.</li><li>Un bouton de rendez-vous visible, sur téléphone aussi.</li><li>Des textes relus et validés par vous, que vous pouvez envoyer.</li></ul></article></div>
+<div class="scene scene3">
 <div class="bascule" role="group" aria-label="Comparer deux versions">
 <button type="button" aria-pressed="false" data-vue="avant">Ce qu'on voit souvent</button>
 <button type="button" aria-pressed="true" data-vue="apres">Ce qu'on construit</button>
@@ -63,7 +160,7 @@
 </div>
 <div class="vue apres" data-nom="apres">
 <span class="logo"><svg viewBox="0 0 40 40" aria-hidden="true" fill="currentColor"><path d="M4 34L20 6l16 28h-9l-7-13-7 13z"/></svg>Atlas Cap</span>
-<img class="visuel" src="images/entete.jpg" fetchpriority="high" width="1200" height="675" alt="Consultante souriante devant son ordinateur, exemple de photo d'en-tête">
+<img class="visuel" src="images/entete.jpg" loading="lazy" width="1200" height="675" alt="Consultante souriante devant son ordinateur, exemple de photo d'en-tête">
 <p class="sur">Camille Exemple, conseil de gestion</p>
 <h4>Dirigeants de PME : une équipe qui avance sans tout attendre de vous.</h4>
 <p>Organisation, management, pilotage. Un seul interlocuteur.</p>
@@ -77,73 +174,33 @@
 </div>
 </div>
 <p class="legende">Maquette de démonstration.</p>
-</div>
-</div></header>
-
-<section id="exemples"><div class="bloc">
-<p class="sur">Exemples</p>
-<h2>Et le vôtre, il ressemblerait à quoi&nbsp;?</h2>
-<p>Trois sites de démonstration complets, entreprises fictives. Ouvrez-les.</p>
-<div class="maquettes"><article class="maquette revele" style="--teinte:#1F3A5F"><span class="logo"><svg viewBox="0 0 40 40" aria-hidden="true" fill="currentColor"><circle cx="20" cy="20" r="15" fill="none" stroke="currentColor" stroke-width="5"/><path d="M20 9l6 17-6-4-6 4z"/></svg>Nordé Conseil</span><h3>Restaurants et hôtels : un service qui tient les soirs de pointe.</h3><a class="faux-bouton" href="demo-norde.html">Ouvrir le site d'exemple<span class="sr"> Nordé Conseil</span></a><small>Maquette de démonstration</small></article><article class="maquette revele" style="--teinte:#7A2E22"><span class="logo"><svg viewBox="0 0 40 40" aria-hidden="true" fill="currentColor"><path d="M6 34V6h8v11L25 6h11L22 20l14 14H25L14 23v11z"/></svg>Kora Stratégie</span><h3>Jeunes entreprises : un plan d'action clair pour les six prochains mois.</h3><a class="faux-bouton" href="demo-kora.html">Ouvrir le site d'exemple<span class="sr"> Kora Stratégie</span></a><small>Maquette de démonstration</small></article><article class="maquette revele" style="--teinte:#2F5445"><span class="logo"><svg viewBox="0 0 40 40" aria-hidden="true" fill="currentColor"><path d="M4 34v-8h11v-9h11V8h11v26z"/></svg>Palier & Co</span><h3>PME familiales : préparer la relève sans bloquer l'activité.</h3><a class="faux-bouton" href="demo-palier.html">Ouvrir le site d'exemple<span class="sr"> Palier & Co</span></a><small>Maquette de démonstration</small></article></div>
+</div><div class="appel-ligne"><a class="bouton" href="#appel">Réserver mon appel de 20 minutes</a><p class="rassure">Sans engagement · Réponse sous 48 h · 100 % à distance</p></div>
 </div></section>
 
-<section class="logos" aria-label="Identités dessinées pour nos maquettes"><div class="bloc">
-<p class="sur">Une identité soignée, voilà ce que ça donne</p>
-<div class="defile"><div class="piste"><div class="rang"><span class="logo"><svg viewBox="0 0 40 40" aria-hidden="true" fill="currentColor"><path d="M4 34L20 6l16 28h-9l-7-13-7 13z"/></svg>Atlas Cap</span><span class="logo"><svg viewBox="0 0 40 40" aria-hidden="true" fill="currentColor"><circle cx="20" cy="20" r="15" fill="none" stroke="currentColor" stroke-width="5"/><path d="M20 9l6 17-6-4-6 4z"/></svg>Nordé Conseil</span><span class="logo"><svg viewBox="0 0 40 40" aria-hidden="true" fill="currentColor"><path d="M6 34V6h8v11L25 6h11L22 20l14 14H25L14 23v11z"/></svg>Kora Stratégie</span><span class="logo"><svg viewBox="0 0 40 40" aria-hidden="true" fill="currentColor"><path d="M4 34v-8h11v-9h11V8h11v26z"/></svg>Palier & Co</span><span class="logo"><svg viewBox="0 0 40 40" aria-hidden="true" fill="currentColor"><circle cx="14" cy="20" r="10" fill="none" stroke="currentColor" stroke-width="5"/><circle cx="26" cy="20" r="10" fill="none" stroke="currentColor" stroke-width="5"/></svg>Liénaïa</span></div><div class="rang" aria-hidden="true"><span class="logo"><svg viewBox="0 0 40 40" aria-hidden="true" fill="currentColor"><path d="M4 34L20 6l16 28h-9l-7-13-7 13z"/></svg>Atlas Cap</span><span class="logo"><svg viewBox="0 0 40 40" aria-hidden="true" fill="currentColor"><circle cx="20" cy="20" r="15" fill="none" stroke="currentColor" stroke-width="5"/><path d="M20 9l6 17-6-4-6 4z"/></svg>Nordé Conseil</span><span class="logo"><svg viewBox="0 0 40 40" aria-hidden="true" fill="currentColor"><path d="M6 34V6h8v11L25 6h11L22 20l14 14H25L14 23v11z"/></svg>Kora Stratégie</span><span class="logo"><svg viewBox="0 0 40 40" aria-hidden="true" fill="currentColor"><path d="M4 34v-8h11v-9h11V8h11v26z"/></svg>Palier & Co</span><span class="logo"><svg viewBox="0 0 40 40" aria-hidden="true" fill="currentColor"><circle cx="14" cy="20" r="10" fill="none" stroke="currentColor" stroke-width="5"/><circle cx="26" cy="20" r="10" fill="none" stroke="currentColor" stroke-width="5"/></svg>Liénaïa</span></div></div></div>
-<p class="legende">Identités dessinées pour nos maquettes de démonstration.</p>
-</div></section>
-
-<section id="avantapres"><div class="bloc">
-<p class="sur">Avant, après</p>
-<h2>Faire son site à la dure, ou le faire cadrer</h2>
-<div class="pieces">
-<article class="piece"><h3>Avant</h3><ul><li>Vous choisissez un outil et un modèle le soir, entre deux missions</li><li>La page reste vide parce que les textes restent à écrire</li><li>Un prospect tape votre nom et ne comprend pas ce que vous faites</li><li>Le prix final dépend d'options découvertes en route</li></ul></article><article class="piece"><h3>Après</h3><ul><li>Vous répondez à des questions précises sur votre activité</li><li>Les textes sont rédigés à partir de vos réponses</li><li>Offre et client type visibles en haut de page</li><li>Périmètre et prix écrits avant le démarrage</li></ul></article>
-</div>
-</div></section>
-
-<section id="projetez"><div class="bloc">
-<p class="sur">Projetez-vous</p>
-<h2>Trois moments où votre site travaille pour vous</h2>
-<div class="situations"><article class="situation revele"><img src="images/prospect.jpg" width="1200" height="675" loading="lazy" alt="Homme regardant attentivement son téléphone le soir dans son arrière-boutique"><h3>Ce soir, un dirigeant vous cherche</h3><p>Il a votre nom et son téléphone. En quelques secondes, il voit ce que vous faites, pour qui, et comment vous joindre.</p></article><article class="situation revele"><img src="images/recommande.jpg" width="1200" height="675" loading="lazy" alt="Une femme montre son téléphone à un collègue à la terrasse d'un café"><h3>Un ancien client parle de vous</h3><p>Au lieu d'expliquer pendant dix minutes, il envoie votre adresse. Votre travail se présente tout seul.</p></article><article class="situation revele"><img src="images/rendezvous.jpg" width="1200" height="675" loading="lazy" alt="Consultant serrant la main d'une cliente au-dessus d'une table de réunion"><h3>Le premier rendez-vous commence mieux</h3><p>La personne a lu votre méthode avant de venir. Vous parlez de son problème, pas de votre présentation.</p></article></div>
+<section id="comment"><div class="bloc">
+<p class="sur">Comment ça marche</p>
+<h2>La méthode Vitrine en 4 étapes</h2>
+<ol class="etapes4">
+<li><h3>Diagnostic</h3><p>20 minutes en visio sur votre activité, vos clients et ce que le site doit faire.</p></li>
+<li><h3>Maquette</h3><p>Vous la voyez avant le développement. Si elle ne convient pas et que vous le dites avant d'autoriser le développement, les sommes versées sont remboursées.</p></li>
+<li><h3>Construction</h3><p>Après votre accord écrit, le site est réalisé puis contrôlé. Vous le relisez.</p></li>
+<li><h3>Mise en ligne</h3><p>Le site est publié après votre relecture. Formule Vitrine : 10 jours ouvrés à réception de vos contenus et validations.</p></li>
+</ol>
+<div class="appel-ligne"><a class="bouton" href="#appel">Réserver mon appel de 20 minutes</a><p class="rassure">Sans engagement · Réponse sous 48 h · 100 % à distance</p></div>
 </div></section>
 
 <section id="pourquoi"><div class="bloc">
-<p class="sur">Pourquoi nous</p>
-<h2>Une seule spécialité : le site des consultants en gestion</h2>
-<p>Un seul interlocuteur, un périmètre écrit avant de commencer et un contrôle de chaque page avant livraison.</p>
-<div class="tableau" tabindex="0" role="region" aria-label="Comparatif des solutions"><table>
-<thead><tr><th scope="col"></th><th scope="col">Agence</th><th scope="col">Freelance</th><th scope="col">Faire soi-même</th><th scope="col" class="nous">Vitrine Conseil</th></tr></thead>
-<tbody>
-<tr><th scope="row">Prix relevé</th><td data-col="Agence">4 000 à 12 000 € HT<sup>1</sup></td><td data-col="Freelance">variable selon le vendeur<sup>2</sup></td><td data-col="Faire soi-même">0 à 30 € par mois<sup>3</sup></td><td class="nous" data-col="Vitrine Conseil">550 à 1 200 €</td></tr>
-<tr><th scope="row">Textes</th><td data-col="Agence">à vérifier sur le devis</td><td data-col="Freelance">à vérifier sur le devis</td><td data-col="Faire soi-même">à votre charge</td><td class="nous" data-col="Vitrine Conseil">rédigés à partir de vos réponses</td></tr>
-<tr><th scope="row">Interlocuteur</th><td data-col="Agence">à vérifier sur le devis</td><td data-col="Freelance">le freelance</td><td data-col="Faire soi-même">vous-même</td><td class="nous" data-col="Vitrine Conseil">un seul : le fondateur</td></tr>
-<tr><th scope="row">Contrôle avant mise en ligne</th><td data-col="Agence">à vérifier sur le devis</td><td data-col="Freelance">à vérifier sur le devis</td><td data-col="Faire soi-même">à votre charge</td><td class="nous" data-col="Vitrine Conseil">grille des 10 points et votre relecture</td></tr>
-</tbody></table></div>
-<p class="legende">Relevé du 14/12/2026, extraits de recherche, pages non ouvertes une par une ; les périmètres diffèrent. <sup>1</sup> Agences pour avocats, chiffres publiés par une agence qui vend ce service (kolonell.com). <sup>2</sup> Sites vitrines sur ComeUp, prix affichés en dollars, non repris ici. <sup>3</sup> Logiciels de création de site.</p>
-</div></section>
-
-<figure class="photo">
-<img src="bureau.jpg" width="1344" height="756" loading="lazy" alt="Deux mains annotent au crayon rouge la maquette imprimée d'un site, près d'un ordinateur portable">
-<figcaption><p class="main">Avant livraison, chaque page passe au crayon rouge.</p></figcaption>
-</figure>
-
-<section id="methode"><div class="bloc">
-<p class="sur">Méthode</p>
-<h2>Vous savez toujours où en est votre projet</h2>
-<ol class="etapes">
-<li class="revele"><div><h3>Appel de 20 minutes</h3><p>Votre activité, vos clients, ce que le site doit faire.</p></div><p class="recu"><strong>Vous recevez :</strong> un avis sur la formule adaptée, sans engagement.</p></li>
-<li class="revele"><div><h3>Cadrage écrit</h3><p>Votre projet mis par écrit.</p></div><p class="recu"><strong>Vous recevez :</strong> pages, textes à fournir, délai et prix.</p></li>
-<li class="revele"><div><h3>Accord et paiement</h3><p>Vous validez le cadrage et réglez selon les modalités écrites.</p></div><p class="recu"><strong>Vous recevez :</strong> la confirmation écrite de votre commande. Rien ne démarre sans votre accord.</p></li>
-<li class="revele"><div><h3>Questionnaire de démarrage</h3><p>Huit questions : activité, clients, objectif, pages, informations à afficher, style, éléments existants, validation.</p></div><p class="recu"><strong>Vous recevez :</strong> la liste de ce qu'il reste à fournir.</p></li>
-<li class="revele"><div><h3>Réalisation</h3><p>Un prestataire réalise le site à partir du cadrage. Vous gardez un seul interlocuteur.</p></div><p class="recu"><strong>Vous recevez :</strong> une version à relire avant toute mise en ligne.</p></li>
-<li class="revele"><div><h3>Contrôle et livraison</h3><p>Chaque page est vérifiée avec la grille des dix points.</p></div><p class="recu"><strong>Vous recevez :</strong> le site contrôlé et ce qu'il faut pour le mettre à jour.</p></li>
-</ol>
-<a class="bouton" href="#appel">Réserver un appel de 20 minutes</a>
+<p class="sur">Comparer</p>
+<h2>Agence classique ou Vitrine Conseil ?</h2>
+<div class="tableau deux" tabindex="0" role="region" aria-label="Comparatif en deux colonnes"><table>
+<thead><tr><th scope="col"></th><th scope="col">Agence classique</th><th scope="col" class="nous">Vitrine Conseil</th></tr></thead><tbody><tr><th scope="row">Prix</th><td data-col="Agence classique">souvent sur devis</td><td class="nous" data-col="Vitrine Conseil">affiché : 550, 700 ou 1 200 € HT</td></tr><tr><th scope="row">Délai</th><td data-col="Agence classique">à vérifier sur le devis</td><td class="nous" data-col="Vitrine Conseil">écrit avant le démarrage (formule Vitrine : 10 jours ouvrés)</td></tr><tr><th scope="row">Maquette</th><td data-col="Agence classique">à vérifier sur le devis</td><td class="nous" data-col="Vitrine Conseil">avant le développement, remboursement si vous la refusez à temps</td></tr><tr><th scope="row">Paiement</th><td data-col="Agence classique">à vérifier sur le devis</td><td class="nous" data-col="Vitrine Conseil">intégral à la commande</td></tr><tr><th scope="row">Textes</th><td data-col="Agence classique">à vérifier sur le devis</td><td class="nous" data-col="Vitrine Conseil">rédigés à partir de vos réponses, validés par vous</td></tr><tr><th scope="row">Interlocuteur</th><td data-col="Agence classique">à vérifier sur le devis</td><td class="nous" data-col="Vitrine Conseil">un seul : le fondateur</td></tr><tr><th scope="row">Spécialité</th><td data-col="Agence classique">souvent généraliste</td><td class="nous" data-col="Vitrine Conseil">consultants en gestion</td></tr></tbody></table></div>
+<p class="legende">Les agences diffèrent : vérifiez chaque point sur le devis que vous recevez. <a href="cgv.html">Nos conditions de vente</a>.</p>
+<div class="appel-ligne"><a class="bouton" href="#appel">Réserver mon appel de 20 minutes</a><p class="rassure">Sans engagement · Réponse sous 48 h · 100 % à distance</p></div>
 </div></section>
 
 <section id="contenu"><div class="bloc">
 <p class="sur">Ce que vous recevez</p>
-<h2>Cinq pièces, chacune répond à une question du visiteur</h2>
+<h2>Votre site répond aux cinq questions d'un prospect</h2>
 <div class="pieces">
 <article class="piece revele"><span class="main">« Est-ce pour moi ? »</span><h3>Votre offre</h3><p>Qui vous accompagnez, sur quels problèmes, avec quel résultat attendu de la mission.</p></article>
 <article class="piece revele"><span class="main">« Qui est cette personne ? »</span><h3>Votre parcours</h3><p>Visage, formation, expérience. Ce qu'un prospect peut vérifier.</p></article>
@@ -152,46 +209,56 @@
 <article class="piece revele"><span class="main">« Et maintenant ? »</span><h3>Le contact</h3><p>Un bouton visible partout, sur ordinateur comme sur téléphone.</p></article>
 </div>
 <ul class="recus">
-<li>Les pages prévues dans votre formule</li>
+<li>Les pages : 1, jusqu'à 5 ou jusqu'à 10 selon la formule</li>
 <li>Les textes, rédigés à partir de vos réponses</li>
 <li>Une version lisible sur téléphone et sur ordinateur</li>
 <li>Le titre et la description de chaque page pour Google</li>
 <li>Les fichiers du site, listés au cadrage</li>
-<li>Le nombre de corrections écrit avant le démarrage</li>
+<li>Les retouches : 1, 2 ou 3 révisions selon la formule</li>
 </ul>
 <p class="legende">Nom de domaine et hébergement : ils sont à la charge du client, précisé par écrit au cadrage.</p>
+<div class="appel-ligne"><a class="bouton" href="#appel">Réserver mon appel de 20 minutes</a><p class="rassure">Sans engagement · Réponse sous 48 h · 100 % à distance</p></div>
+</div></section>
+<section id="pour-vous"><div class="bloc">
+<p class="sur">Est-ce pour vous ?</p>
+<h2>Pour vous si, pas pour vous si</h2>
+<div class="pieces duo3"><article class="piece oui"><h3>Pour vous si</h3><ul><li>Vous êtes consultant indépendant ou petit cabinet en gestion.</li><li>Vous voulez que votre site amène à prendre rendez-vous.</li><li>Vous acceptez de répondre à des questions précises et de relire.</li></ul></article><article class="piece non"><h3>Pas pour vous si</h3><ul><li>Vous cherchez un site à 50 €.</li><li>Vous voulez une boutique en ligne.</li><li>Vous attendez une garantie de clients ou de position sur Google.</li></ul></article></div>
+<div class="appel-ligne"><a class="bouton" href="#appel">Réserver mon appel de 20 minutes</a><p class="rassure">Sans engagement · Réponse sous 48 h · 100 % à distance</p></div>
 </div></section>
 
 <section id="formules"><div class="bloc">
 <span class="sur">Formules</span>
-<h2>Trois formules, un périmètre écrit avant de commencer</h2>
+<h2>Trois formules, de 550 € à 1 200 € HT</h2>
 <div class="pieces">
-<article class="piece"><span class="main">&nbsp;</span><h3>Une page</h3><p style="font:700 2rem var(--titre)">550 €</p><ul><li>1 page</li><li>Textes rédigés</li><li>Version téléphone</li><li>Bouton de rendez-vous</li><li>1 révision</li></ul><p><a class="bouton" href="#appel">Réserver un appel de 20 minutes</a></p></article><article class="piece" style="border-width:4px;box-shadow:8px 8px 0 var(--sauge)"><span class="main">La formule recommandée</span><h3>Vitrine</h3><p style="font:700 2rem var(--titre)">700 €</p><ul><li>Jusqu'à 5 pages</li><li>Textes rédigés</li><li>Référencement de base (titres, descriptions)</li><li>Formulaire de contact</li><li>2 révisions</li><li>Livraison : 10 jours ouvrés</li></ul><p><a class="bouton" href="#appel">Réserver un appel de 20 minutes</a></p></article><article class="piece"><span class="main">&nbsp;</span><h3>Vitrine complète</h3><p style="font:700 2rem var(--titre)">1 200 €</p><ul><li>Jusqu'à 10 pages</li><li>Textes rédigés</li><li>3 études de cas</li><li>Identité simple</li><li>3 révisions</li></ul><p><a class="bouton" href="#appel">Réserver un appel de 20 minutes</a></p></article>
+<article class="piece"><span class="main">&nbsp;</span><h3>Une page</h3><p style="font:700 2rem var(--titre)">550 € HT</p><ul><li>1 page</li><li>Textes rédigés</li><li>Version téléphone</li><li>Bouton de rendez-vous</li><li>1 révision</li></ul><p><a class="bouton" href="#appel">Réserver mon appel de 20 minutes</a></p><p class="rassure">Sans engagement · Réponse sous 48 h</p></article><article class="piece" style="border-width:4px;box-shadow:8px 8px 0 var(--sauge)"><span class="main">Recommandé</span><h3>Vitrine</h3><p style="font:700 2rem var(--titre)">700 € HT</p><ul><li>Jusqu'à 5 pages</li><li>Textes rédigés</li><li>Référencement de base (titres, descriptions)</li><li>Formulaire de contact</li><li>2 révisions</li><li>Livraison : 10 jours ouvrés</li></ul><p><a class="bouton" href="#appel">Réserver mon appel de 20 minutes</a></p><p class="rassure">Sans engagement · Réponse sous 48 h</p></article><article class="piece"><span class="main">&nbsp;</span><h3>Vitrine complète</h3><p style="font:700 2rem var(--titre)">1 200 € HT</p><ul><li>Jusqu'à 10 pages</li><li>Textes rédigés</li><li>3 études de cas</li><li>Identité simple</li><li>3 révisions</li></ul><p><a class="bouton" href="#appel">Réserver mon appel de 20 minutes</a></p><p class="rassure">Sans engagement · Réponse sous 48 h</p></article>
 </div>
+<p class="legende">Prix en euros hors taxes. Règlement intégral à la commande. <a href="cgv.html">Conditions générales de vente</a>.</p>
+<div class="garantie"><h3>Garantie de la maquette</h3><p>Si la maquette ne convient pas, vous êtes remboursé des sommes versées, à condition de l'indiquer avant d'autoriser par écrit le développement.</p></div>
 </div></section>
-
 <section id="qui"><div class="bloc qui">
 <div class="portrait revele"><img src="aubin.jpg" alt="Aubin, fondateur de Vitrine Conseil, en costume" width="800" height="1000" loading="lazy" onerror="this.remove()"></div>
 <div class="revele">
 <p class="sur">Qui vous accompagne</p>
-<h2>Aubin, fondateur</h2>
+<h2>Un seul interlocuteur : Aubin, fondateur</h2>
 <p class="chapo">Je cadre votre site avec vous : ce que vous faites, pour qui, et ce qui doit donner envie de vous appeler.</p>
 <p>Vitrine Conseil se lance&nbsp;: pas de grande équipe ni de longue liste de clients à afficher. Un interlocuteur, un cadrage écrit, un contrôle avant livraison.</p>
 <p class="main">Vous jugez sur le travail, pas sur les promesses.</p>
 </div>
+<div class="appel-ligne"><a class="bouton" href="#appel">Réserver mon appel de 20 minutes</a><p class="rassure">Sans engagement · Réponse sous 48 h · 100 % à distance</p></div>
 </div></section>
-
-<section id="questions"><div class="bloc fiche">
+<section id="questions"><div class="bloc fiche numeros">
 <p class="sur">Questions</p>
-<h2>Avant de vous lancer</h2>
+<h2>Prix, délai, distance : vos questions</h2>
 <details><summary>Et si la première maquette ne me convient pas ?</summary><div class="reponse"><p>Vous le signalez avant le début du développement : les sommes versées vous sont remboursées. Une fois le développement lancé, ce remboursement ne s'applique plus.</p></div></details>
 <details><summary>Pourquoi n'y a-t-il pas encore d'avis clients ?</summary><div class="reponse"><p>L'activité démarre. Nous n'inventons pas d'avis : jugez sur les trois sites d'exemple.</p></div></details>
 <details><summary>Je travaille surtout par recommandation. Ai-je besoin d'un site ?</summary><div class="reponse"><p>Une personne à qui l'on a donné votre nom peut vouloir se renseigner avant de vous appeler. Le site lui montre ce que vous faites, pour qui, et comment vous joindre. Il présente votre activité, sans promettre de nouveaux clients.</p></div></details>
 <details><summary>Un site m'apportera-t-il des clients ?</summary><div class="reponse"><p>Nous ne le promettons pas. La prestation ne garantit ni clients, ni ventes, ni position dans les moteurs de recherche. Vous obtenez un site qui présente clairement votre activité et les informations que vous fournissez.</p></div></details>
+<details><summary>Tout peut-il se faire à distance ?</summary><div class="reponse"><p>Oui. L'appel se fait en visio, le cadrage est écrit, et vous relisez le site en ligne avant sa publication.</p></div></details>
 <details><summary>Qui réalise mon site ?</summary><div class="reponse"><p>Aubin, le fondateur, cadre le projet avec vous et le coordonne. Un prestataire réalise le site à partir du cadrage écrit. Vous gardez un seul interlocuteur, qui contrôle le rendu avant de vous le transmettre.</p></div></details>
 <details><summary>Vitrine Conseil se lance. Pourquoi vous confier mon projet ?</summary><div class="reponse"><p>Nous n'avons pas de longue liste de clients à vous montrer, et nous préférons le dire. Ce que vous pouvez juger : un périmètre écrit avant le démarrage, une version à relire et un contrôle avant livraison. Les maquettes de cette page sont des démonstrations, pas des réalisations pour des clients.</p></div></details>
-<details><summary>Combien cela coûte-t-il ?</summary><div class="reponse"><p>Trois formules : une page à 550 €, Vitrine à 700 € (jusqu'à 5 pages), Vitrine complète à 1 200 € (jusqu'à 10 pages). Le périmètre est écrit avant le démarrage. Rien ne démarre sans votre accord.</p></div></details>
-<details><summary>Combien de temps cela prend-il ?</summary><div class="reponse"><p>10 jours ouvrés, à partir de la réception de vos contenus et de vos validations. La date est écrite au cadrage.</p></div></details>
+<details><summary>Combien cela coûte-t-il ?</summary><div class="reponse"><p>Trois formules : une page à 550 € HT, Vitrine à 700 € HT (jusqu'à 5 pages), Vitrine complète à 1 200 € HT (jusqu'à 10 pages). Le périmètre est écrit avant le démarrage. Rien ne démarre sans votre accord.</p></div></details>
+<details><summary>Quand se fait le paiement ?</summary><div class="reponse"><p>Le règlement est intégral à la commande. La garantie de la maquette s'applique avant le début du développement, comme l'écrivent les <a href="cgv.html">conditions générales de vente</a>.</p></div></details>
+<details><summary>Combien de temps cela prend-il ?</summary><div class="reponse"><p>Formule Vitrine : 10 jours ouvrés après réception de vos contenus et validations. Pour les autres formules, le délai est écrit au cadrage.</p></div></details>
 <details><summary>Je ne sais pas quoi écrire. Comment faire ?</summary><div class="reponse"><p>Le cadrage part de questions concrètes : votre activité, les personnes à qui vous vous adressez, l'objectif du site. Il précise les textes à fournir et qui les rédige. Vous savez ainsi quoi préparer avant de commencer.</p></div></details>
 <details><summary>Et si la version proposée ne me convient pas ?</summary><div class="reponse"><p>Vous la relisez avant toute mise en ligne et vous dites ce qui doit changer. Les corrections se font dans le cadre du périmètre convenu. Leur nombre est fixé au cadrage et écrit avant le démarrage.</p></div></details>
 <details><summary>L'hébergement, le nom de domaine et la maintenance sont-ils compris ?</summary><div class="reponse"><p>L'hébergement et le nom de domaine sont précisés au cadrage, par écrit, avant le démarrage. La maintenance n'est pas comprise, sauf accord écrit. Si vous avez déjà un nom de domaine ou un hébergement, signalez-le dès le premier échange.</p></div></details>
@@ -199,43 +266,20 @@
 <details><summary>Ma profession encadre la communication. En tenez-vous compte ?</summary><div class="reponse"><p>Signalez au cadrage les règles et les contraintes qui vous concernent. La conformité réglementaire et la rédaction juridique ne sont pas comprises, sauf accord écrit. Vérifiez les règles propres à votre activité avant la publication.</p></div></details>
 <details><summary>L'appel de 20 minutes m'engage-t-il à quelque chose ?</summary><div class="reponse"><p>Non. Indiquez le nom de votre activité et, si vous en avez un, l'adresse de votre site actuel. Si vous souhaitez aller plus loin, votre projet est mis par écrit.</p></div></details>
 </div></section>
-
-<section class="bande" id="diagnostic"><div class="bloc">
-<p class="sur">Diagnostic gratuit, sans inscription</p>
-<h2>Votre site passe-t-il les dix contrôles&nbsp;?</h2>
-<p>Ouvrez votre site à côté et cochez seulement ce qui est vrai. Rien n'est enregistré ni envoyé.</p>
-<div class="diag">
-<ul class="liste">
-<li><label><input type="checkbox">En haut de page, on comprend ce que je fais et pour qui.</label></li>
-<li><label><input type="checkbox">Sans faire défiler, on voit comment me contacter.</label></li>
-<li><label><input type="checkbox">Mes preuves sont réelles : formation, missions, avis reçus.</label></li>
-<li><label><input type="checkbox">Un visiteur trouve une situation qui ressemble à la sienne.</label></li>
-<li><label><input type="checkbox">On peut m'écrire en deux clics au plus.</label></li>
-<li><label><input type="checkbox">Les paragraphes sont courts et la page respire.</label></li>
-<li><label><input type="checkbox">La page s'ouvre vite sur téléphone avec les données mobiles.</label></li>
-<li><label><input type="checkbox">Elle se lit sur téléphone sans zoomer.</label></li>
-<li><label><input type="checkbox">Le titre de l'onglet dit mon nom et mon métier.</label></li>
-<li><label><input type="checkbox">Dates, offres et liens sont à jour.</label></li>
-</ul>
-<div class="score" aria-live="polite">
-<output>0<small>/10</small></output>
-<div class="jauge"><i></i></div>
-<p id="verdict">Cochez les points que votre site respecte. Pas de site&nbsp;? Le score reste à zéro, et la liste vous sert de plan.</p>
-<a class="bouton" href="grille.html">Voir comment corriger chaque point</a>
-</div>
-</div>
-</div></section>
-
 <section class="bande fin" id="appel"><div class="bloc">
-<h2>Réserver un appel de 20 minutes</h2>
-<p>La réservation en ligne n'est pas encore ouverte. Écrivez à <a href="mailto:contact.takeifa@gmail.com?subject=Appel%20de%2020%20minutes">contact.takeifa@gmail.com</a> avec le nom de votre activité et deux créneaux possibles.</p>
-<!-- AGENDA : quand le compte de rendez-vous existe, remplacer le href du bouton ci-dessous par son adresse. -->
-<a class="bouton" id="agenda" href="mailto:contact.takeifa@gmail.com?subject=Appel%20de%2020%20minutes">Proposer un créneau par e-mail</a>
-<a class="bouton clair" href="https://www.linkedin.com/in/aubin-amoussou-8525041a7/">Écrire sur LinkedIn</a>
+<h2>Chaque semaine, votre site peut laisser partir des prospects</h2>
+<p class="grand">Vous êtes arrivé jusqu'ici. Parlons de votre site.</p>
+<p>Choisissez votre créneau dans l'agenda en ligne. La visio se fait sur Google Meet.</p>
+<a class="bouton" id="agenda" href="https://calendly.com/contact-takeifa/appel-decouverte" target="_blank" rel="noopener">Réserver mon appel de 20 minutes</a>
+<p class="rassure">Sans engagement · Réponse sous 48 h · 100 % à distance</p>
+<p><a href="mailto:contact.takeifa@gmail.com?subject=Appel%20de%2020%20minutes">contact.takeifa@gmail.com</a></p>
 </div></section>
 
-<footer><div class="bloc">Vitrine Conseil, Cotonou, Bénin. Contact : <a href="mailto:contact.takeifa@gmail.com">contact.takeifa@gmail.com</a> · <a href="https://www.linkedin.com/in/aubin-amoussou-8525041a7/">LinkedIn</a> · <a href="grille.html">La grille en 10 points</a> · <a href="mentions.html">Mentions légales</a></div></footer>
-<a class="bouton barre-appel" href="#appel">Réserver un appel de 20 minutes</a>
+<a class="bulle" id="question" href="mailto:contact.takeifa@gmail.com?subject=Une%20question" aria-label="Une question ? Écrire un e-mail">Une question ?</a>
+<footer><div class="bloc">Vitrine Conseil · Travail 100 % à distance · Clients en France et en Europe · Horaires de Paris
+<p class="pied"><a href="#appel">Contact</a> · <a href="#qui">À propos</a> · <a href="mentions.html">Mentions légales</a> · <a href="cgv.html">CGV</a> · <a href="grille.html">La grille en 10 points</a></p>
+<p><a href="mailto:contact.takeifa@gmail.com">contact.takeifa@gmail.com</a></p></div></footer>
+<a class="bouton barre-appel" href="#appel">Réserver mon appel de 20 minutes</a>
 
 <script>
 const boutons=document.querySelectorAll('.bascule button');
@@ -244,14 +288,25 @@ boutons.forEach(x=>x.setAttribute('aria-pressed',x===b));
 document.querySelectorAll('.vue').forEach(v=>v.hidden=v.dataset.nom!==b.dataset.vue);
 }));
 const cases=[...document.querySelectorAll('.liste input')];
-cases.forEach(c=>c.addEventListener('change',()=>{
+/* [indice de la case, correction] dans l'ordre de priorité */
+const priorite=[[0,"Dire en haut de page ce que vous faites et pour qui."],[1,"Mettre le contact visible sans faire défiler."],[7,"Rendre la page lisible sur téléphone sans zoomer."],[3,"Décrire une situation que votre client reconnaît."],[2,"Montrer seulement des preuves réelles : formation, missions, avis reçus."],[4,"Permettre de vous écrire en deux clics au plus."],[6,"Alléger la page pour qu'elle s'ouvre vite sur téléphone."],[5,"Raccourcir les paragraphes et laisser respirer la page."],[9,"Mettre à jour les dates, les offres et les liens."],[8,"Écrire votre nom et votre métier dans le titre de l'onglet."]];
+const carte=document.getElementById('carte');
+function majScore(){
 const n=cases.filter(x=>x.checked).length;
 document.querySelector('.score output').innerHTML=n+'<small>/10</small>';
 const j=document.querySelector('.jauge i');
 j.style.width=n*10+'%';
 j.style.background=n<5?'var(--rouge)':n<8?'#D08A1E':'#4E6E5F';
 document.getElementById('verdict').textContent=n<5?"Un visiteur risque de repartir sans comprendre. Commencez par le haut de page et le contact.":n<8?"La base est là. Les points non cochés sont vos prochaines corrections.":n<10?"Solide. Il reste quelques détails à régler.":"Les dix contrôles passent. Gardez-les à jour.";
-}));
+document.getElementById('carte-note').textContent=n;
+document.getElementById('carte-titre').textContent=n>=8?"Votre site convertit":"Votre site perd des rendez-vous";
+carte.classList.toggle('bon',n>=8);
+const aFaire=priorite.filter(p=>!cases[p[0]].checked).slice(0,3);
+document.getElementById('carte-sous').textContent=aFaire.length?(aFaire.length>1?"Vos "+aFaire.length+" corrections prioritaires :":"Votre correction prioritaire :"):"Aucune correction dans ces dix contrôles.";
+document.getElementById('carte-liste').replaceChildren(...aFaire.map(p=>{const li=document.createElement('li');li.textContent=p[1];return li}));
+}
+cases.forEach(c=>c.addEventListener('change',majScore));
+document.getElementById('fini').addEventListener('click',()=>{majScore();carte.hidden=false;carte.scrollIntoView({block:'nearest'});carte.focus({preventScroll:true})});
 if('IntersectionObserver' in window){
 const vu=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('vu');vu.unobserve(e.target)}}),{threshold:.15});
 document.querySelectorAll('.revele').forEach(el=>vu.observe(el));
@@ -274,6 +329,22 @@ if(r.style.height==='0px')d.open=false;r.style.height='';r.style.opacity='';dele
 });
 d.addEventListener('toggle',function(){d.classList.toggle('ouvert',d.open)});
 });})();
+</script>
+<script data-goatcounter="https://aubin.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script>
+/* Mesure des visites sans cookie (GoatCounter, compte aubin). */
+(function(){
+function compter(nom){(window.__mesures=window.__mesures||[]).push(nom);
+if(window.goatcounter&&window.goatcounter.count)window.goatcounter.count({path:nom,title:nom,event:true});}
+var termine=false;
+function finir(){if(termine)return;termine=true;compter('diagnostic-termine');}
+document.getElementById('fini').addEventListener('click',finir);
+document.getElementById('question').addEventListener('click',function(){compter('question-clic');});
+document.querySelectorAll('a[href="#appel"],#agenda').forEach(function(a){a.addEventListener('click',function(){
+if(a.id==='apres-diag')finir();
+compter(a.id==='agenda'?'reserver-envoi':'reserver-clic');
+if(termine)compter(a.id==='agenda'?'reserver-envoi-apres-diagnostic':'reserver-clic-apres-diagnostic');});});
+})();
 </script>
 </body>
 </html>

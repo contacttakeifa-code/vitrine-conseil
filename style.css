@@ -220,3 +220,79 @@ body{padding-bottom:84px}
 .tableau th{background:var(--encre);color:var(--blanc);border:0}
 .tableau td::before{content:attr(data-col);display:block;font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;opacity:.65}
 }
+
+/* === v2 20/12 : conversion === */
+.bouton:not(.clair){background:var(--rouge);border-color:var(--rouge);color:#fff}
+[data-theme=nuit] .bouton:not(.clair){color:#14090a}
+.fin .bouton:not(.clair),[data-theme=nuit] .fin .bouton:not(.clair){background:var(--rouge);border-color:var(--rouge);color:#fff}
+[data-theme=nuit] .fin .bouton:not(.clair){color:#14090a}
+.rassure{font-size:.82rem;font-weight:600;margin:12px 0 0;opacity:.8}
+.appel-ligne{margin-top:30px;text-align:center}
+.appel-ligne .bouton{margin:0}
+.score .rassure{margin:10px 0 0}
+.calcul{font-size:.8rem;opacity:.75;margin:0}
+.petit{font-size:.85rem;margin:14px 0 0}
+.piece .rassure{font-size:.75rem}
+.trois-etapes{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:28px}
+.trois-etapes article{background:var(--blanc);border:1.5px solid var(--encre);padding:24px;box-shadow:8px 8px 0 var(--sauge)}
+.trois-etapes svg{width:48px;height:48px;margin-bottom:12px}
+.preuves{border-block:1.5px solid var(--encre);background:var(--blanc)}
+.preuves .bloc{padding:24px}
+.preuves ul{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:10px 30px;font-weight:600;font-size:.92rem}
+.preuves li::before{content:"✓ ";color:var(--rouge)}
+.pied{margin:8px 0}
+@media(max-width:860px){
+.trois-etapes{grid-template-columns:1fr}
+.heros{padding-top:22px;gap:40px}
+.heros h1{font-size:2.2rem;margin:10px 0 14px}
+.heros .chapo{font-size:1rem}
+.heros .bouton{margin-top:4px}
+.heros .rassure{margin:10px 0 6px}
+}
+.cgv{margin:24px 0;padding-left:1.4em}.cgv li{margin-bottom:12px}
+.fiche .avalider{white-space:normal}
+@media(max-width:860px){.preuves ul{display:block}.preuves li{margin:6px 0}}
+
+.duo{display:flex;flex-wrap:wrap;gap:12px;margin-top:12px}
+.collage{margin:24px 0}.collage img{width:100%;height:auto;display:block;border:2px solid var(--encre,#0F2433)}.collage figcaption{font-size:.9rem;margin-top:8px}
+.trois-etapes h3 em{color:#C0392B;font-style:normal}
+.bulle{position:fixed;right:14px;bottom:14px;z-index:40;background:#0F2433;color:#F4F0E6;border:2px solid #F4F0E6;border-radius:40px;padding:10px 16px;font-weight:600;font-size:.9rem;text-decoration:none}
+@media(max-width:860px){.bulle{bottom:84px}}
+@media(max-width:860px){.bulle{font-size:0;width:44px;height:44px;padding:0;display:grid;place-items:center}.bulle::after{content:"?";font-size:1.2rem}}
+
+/* ---- site_v3 ---- */
+.heros3{grid-template-columns:1fr 1.1fr}
+.pastille a{display:inline-block;border:1.5px solid var(--encre);border-radius:40px;padding:6px 14px;font-size:.82rem;font-weight:700;background:var(--blanc);color:var(--encre);text-decoration:none}
+.film video{display:block;width:100%;height:auto;border:2px solid var(--encre);border-radius:6px;background:#F4F0E6}
+.film button{display:block;margin:10px auto 0;min-height:44px;padding:10px 20px;font:inherit;font-weight:600;background:var(--blanc);color:var(--encre);border:2px solid var(--encre);border-radius:6px;cursor:pointer}
+.pieces.trio .piece:nth-child(n){grid-column:span 2}
+.pieces.duo3 .piece:nth-child(n){grid-column:span 3}
+.duo2{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:28px}
+.bloc-ps,.garantie{border:1.5px solid var(--encre);background:var(--blanc);padding:22px}
+.bloc-ps.solution,.piece.apres-p,.piece.oui{box-shadow:8px 8px 0 var(--sauge)}
+.carte-fenetre{border:1.5px solid var(--encre);background:var(--blanc);border-radius:10px;overflow:hidden}
+.carte-fenetre .barre-f{display:flex;gap:6px;padding:10px 14px;border-bottom:1.5px solid var(--encre)}
+.carte-fenetre .barre-f b{width:11px;height:11px;border-radius:50%;background:var(--rouge)}
+.carte-fenetre .barre-f b:nth-child(2){background:#D08A1E}.carte-fenetre .barre-f b:nth-child(3){background:#4E6E5F}
+.carte-fenetre h3,.carte-fenetre ol{margin:16px 20px}
+.carte-fenetre ol{padding-left:1.2em}
+.carte-fenetre.reel{box-shadow:8px 8px 0 var(--sauge)}
+.bande .verdict-carte{margin:28px auto 0;max-width:640px;background:var(--papier);color:var(--encre);border:3px solid var(--rouge);border-radius:8px;padding:24px}
+.bande .verdict-carte.bon{border-color:#4E6E5F}
+[data-theme=nuit] .bande .verdict-carte{background:#172735;color:#ECE7DA}
+.verdict-carte[hidden]{display:none}
+.note-carte{font:700 1.4rem var(--titre);margin:0}.note-carte strong{font-size:3rem}
+.verdict-carte ol{padding-left:1.2em}
+.etapes4{list-style:none;padding:0;margin:28px 0 0;display:grid;grid-template-columns:repeat(4,1fr);gap:20px;counter-reset:e}
+.etapes4 li{counter-increment:e;border:1.5px solid var(--encre);background:var(--blanc);padding:20px}
+.etapes4 li::before{content:counter(e);display:inline-grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--rouge);color:#fff;font-weight:700}
+.tableau.deux table{min-width:0}
+.scene3{max-width:640px;margin:36px auto 0}
+.garantie{margin-top:20px}
+.numeros{counter-reset:q}
+.numeros summary::before{counter-increment:q;content:counter(q) ". "}
+#questions .numeros summary{justify-content:flex-start;gap:.4em}
+#questions .numeros summary::after{margin-left:auto}
+.fin .grand{font:600 1.35rem var(--titre)}
+@media(max-width:860px){.heros3{grid-template-columns:1fr;gap:24px}.duo2,.etapes4{grid-template-columns:1fr}.pieces.trio .piece:nth-child(n),.pieces.duo3 .piece:nth-child(n){grid-column:span 6}
+.bulle{font-size:.82rem;width:auto;height:auto;padding:10px 14px;display:block}.bulle::after{content:none}}

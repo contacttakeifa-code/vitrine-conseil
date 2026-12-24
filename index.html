@@ -32,13 +32,11 @@
 <a class="lien" href="#formules">Tarifs</a>
 <a class="lien" href="#qui">À propos</a>
 <button type="button" class="theme" id="theme" aria-label="Passer au thème nuit">&#9790;</button>
-<a class="bouton" href="projet.html">Remplir le questionnaire (5&nbsp;min)</a>
 <button type="button" class="menu" id="menu-ouvrir" aria-label="Ouvrir le menu" aria-controls="tiroir" aria-expanded="false"><span></span></button>
 </div></nav>
 <dialog class="tiroir" id="tiroir" aria-label="Menu"><div class="tiroir-fond">
 <button type="button" class="tiroir-fermer" aria-label="Fermer le menu">&times;</button>
 <a href="#metiers">Métiers</a><a href="#exemples">Exemples</a><a href="#comment">Méthode</a><a href="#formules">Tarifs</a><a href="#qui">À propos</a>
-<a class="bouton" href="projet.html">Remplir le questionnaire (5&nbsp;min)</a>
 </div></dialog>
 
 <header id="haut"><div class="bloc heros heros3">
@@ -50,7 +48,7 @@
 <a class="bouton" href="https://calendly.com/contact-takeifa/appel-decouverte" target="_blank" rel="noopener">Réserver un appel de 15&nbsp;minutes</a> <a class="bouton" style="background:transparent;color:inherit;border:2px solid currentColor" href="projet.html">Remplir le questionnaire (5&nbsp;min)</a>
 <p class="rassure">Sans engagement · Réponse sous 48 h · 100 % à distance</p>
 </div>
-<p class="monte"><a href="#exemples"><img src="images/collage-demos.jpg" width="1000" height="640" style="max-width:100%;height:auto" alt="Aperçu de sites de démonstration, entreprises fictives"></a><br><small>Exemples de démonstration (entreprises fictives)</small></p>
+<div class="monte" style="display:flex;flex-wrap:wrap;gap:12px"><a href="#exemples" style="flex:1 1 200px;text-decoration:none"><img src="images/apercu-valmont-1440.webp" width="1440" height="900" alt="Maquette de démonstration pour avocat, entreprise fictive" style="display:block;width:100%;height:auto;border:1.5px solid var(--encre)"><small>Avocat</small></a><a href="#exemples" style="flex:1 1 200px;text-decoration:none"><img src="images/apercu-horizon-1440.webp" width="1440" height="900" alt="Maquette de démonstration pour architecte d'intérieur, entreprise fictive" style="display:block;width:100%;height:auto;border:1.5px solid var(--encre)"><small>Architecte d'intérieur</small></a><a href="#exemples" style="flex:1 1 200px;text-decoration:none"><img src="images/apercu-kora-1440.jpg" width="1440" height="900" alt="Maquette de démonstration pour consultant, entreprise fictive" style="aspect-ratio:16/10;object-fit:cover;object-position:top;display:block;width:100%;height:auto;border:1.5px solid var(--encre)"><small>Consultant</small></a><p style="flex-basis:100%;margin:0"><small>Exemples de démonstration (entreprises fictives)</small></p></div>
 <!-- PREUVE : un vrai témoignage (nom, photo, date, accord écrit) ou rien. -->
 </div>
 <div class="film monte" id="video">
@@ -81,7 +79,7 @@ b.addEventListener('click',()=>{v.muted=!v.muted;b.textContent=v.muted?'Activer 
 </div>
 <div class="duo2">
 <div class="bloc-ps"><h3>Le problème</h3><p>Votre métier se comprend quand vous l'expliquez de vive voix. Votre page, elle, parle à votre place et reste vague.</p></div>
-<div class="bloc-ps solution"><h3>La solution</h3><p>Un site vitrine qui dit ce que vous faites, pour qui, et comment prendre rendez-vous. Nous rédigeons les textes à partir de vos réponses au questionnaire ; vous validez tout.</p></div>
+<div class="bloc-ps solution"><h3>La solution</h3><p>Un site vitrine qui dit ce que vous faites, pour qui, et comment prendre rendez-vous.</p></div>
 </div>
 </div></section>
 
@@ -116,17 +114,16 @@ b.addEventListener('click',()=>{v.muted=!v.muted;b.textContent=v.muted?'Activer 
 <h3 id="carte-titre">Votre site perd des rendez-vous</h3>
 <p id="carte-sous">Vos 3 corrections prioritaires :</p>
 <ol id="carte-liste"></ol>
-<a class="bouton" id="apres-diag" href="projet.html">Remplir le questionnaire (5&nbsp;min)</a>
-<p class="rassure">Sans engagement · Réponse sous 48 h · 100 % à distance</p>
+<a class="lien" id="apres-diag" href="projet.html">Décrire mon projet</a>
+
 </div>
 </div></section>
 <section id="exemples"><div class="bloc">
 <p class="sur">Exemples</p>
-<h2>Trois exemples de sites pour consultants</h2>
-<p>Trois sites de démonstration complets, entreprises fictives. Ouvrez-les.</p>
-<figure class="collage"><img src="images/collage-demos.jpg" alt="Deux sites de démonstration sur ordinateur et un sur téléphone, entreprises fictives" width="1000" height="640" loading="lazy"><figcaption>Nos démonstrations (entreprises fictives), sur ordinateur et sur téléphone. Pages web en HTML et CSS.</figcaption></figure>
-<div class="maquettes"><article class="maquette revele" style="--teinte:#1F3A5F"><span class="logo"><svg viewBox="0 0 40 40" aria-hidden="true" fill="currentColor"><circle cx="20" cy="20" r="15" fill="none" stroke="currentColor" stroke-width="5"/><path d="M20 9l6 17-6-4-6 4z"/></svg>Nordé Conseil</span><h3>Conseil en organisation pour restaurants et hôtels.</h3><a class="faux-bouton" href="demo-norde.html">Ouvrir le site d'exemple<span class="sr"> Nordé Conseil</span></a><small>Maquette de démonstration</small></article><article class="maquette revele" style="--teinte:#7A2E22"><span class="logo"><svg viewBox="0 0 40 40" aria-hidden="true" fill="currentColor"><path d="M6 34V6h8v11L25 6h11L22 20l14 14H25L14 23v11z"/></svg>Kora Stratégie</span><h3>Jeunes entreprises : un plan d'action clair pour les six prochains mois.</h3><a class="faux-bouton" href="demo-kora.html">Ouvrir le site d'exemple<span class="sr"> Kora Stratégie</span></a><small>Maquette de démonstration</small></article><article class="maquette revele" style="--teinte:#2F5445"><span class="logo"><svg viewBox="0 0 40 40" aria-hidden="true" fill="currentColor"><path d="M4 34v-8h11v-9h11V8h11v26z"/></svg>Palier & Co</span><h3>PME familiales : préparer la relève sans bloquer l'activité.</h3><a class="faux-bouton" href="demo-palier.html">Ouvrir le site d'exemple<span class="sr"> Palier & Co</span></a><small>Maquette de démonstration</small></article></div>
-<div class="appel-ligne"><a class="bouton" href="projet.html">Remplir le questionnaire (5&nbsp;min)</a><p class="rassure">Sans engagement · Réponse sous 48 h · 100 % à distance</p></div>
+<h2>Un exemple par métier</h2>
+<p>Trois sites de démonstration (entreprises fictives) : avocat, architecte d'intérieur, consultant. Ouvrez-les.</p>
+<div class="maquettes"><article class="maquette revele" style="--teinte:#1F3A5F"><span class="logo">Cabinet Valmont</span><h3>Droit du travail et droit de la famille.</h3><a class="faux-bouton" href="demo-valmont.html">Ouvrir le site d'exemple<span class="sr"> Cabinet Valmont</span></a><small>Avocat · maquette de démonstration</small></article><article class="maquette revele" style="--teinte:#2F5445"><span class="logo">Studio Horizon</span><h3>Transformer vos volumes en espaces de vie qui vous ressemblent.</h3><a class="faux-bouton" href="demo-horizon.html">Ouvrir le site d'exemple<span class="sr"> Studio Horizon</span></a><small>Architecte d'intérieur · maquette de démonstration</small></article><article class="maquette revele" style="--teinte:#7A2E22"><span class="logo"><svg viewBox="0 0 40 40" aria-hidden="true" fill="currentColor"><path d="M6 34V6h8v11L25 6h11L22 20l14 14H25L14 23v11z"/></svg>Kora Stratégie</span><h3>Jeunes entreprises : un plan d'action clair pour les six prochains mois.</h3><a class="faux-bouton" href="demo-kora.html">Ouvrir le site d'exemple<span class="sr"> Kora Stratégie</span></a><small>Consultant · maquette de démonstration</small></article></div>
+
 </div></section>
 <section class="preuves" aria-label="Ce que vous pouvez vérifier"><div class="bloc">
 <ul>
@@ -148,7 +145,7 @@ b.addEventListener('click',()=>{v.muted=!v.muted;b.textContent=v.muted?'Activer 
 <h3>En réalité : le prospect peut partir en 5 secondes</h3>
 <ol><li>Il ne voit pas si vous traitez son problème.</li><li>Il ne sait pas à qui vous vous adressez.</li><li>Il ne trouve pas tout de suite comment prendre rendez-vous.</li></ol></div>
 </div>
-<div class="appel-ligne"><a class="bouton" href="projet.html">Remplir le questionnaire (5&nbsp;min)</a><p class="rassure">Sans engagement · Réponse sous 48 h · 100 % à distance</p></div>
+
 </div></section>
 
 <section id="avantapres"><div class="bloc">
@@ -189,7 +186,7 @@ b.addEventListener('click',()=>{v.muted=!v.muted;b.textContent=v.muted?'Activer 
 </div>
 </div>
 <p class="legende">Maquette de démonstration.</p>
-</div><div class="appel-ligne"><a class="bouton" href="projet.html">Remplir le questionnaire (5&nbsp;min)</a><p class="rassure">Sans engagement · Réponse sous 48 h · 100 % à distance</p></div>
+</div>
 </div></section>
 
 <section id="comment"><div class="bloc">
@@ -197,20 +194,21 @@ b.addEventListener('click',()=>{v.muted=!v.muted;b.textContent=v.muted?'Activer 
 <h2>La méthode Vitrine en 4 étapes</h2>
 <ol class="etapes4">
 <li><h3>Diagnostic</h3><p>Un questionnaire de 5 minutes sur votre activité, vos clients et ce que le site doit faire. Un échange de vive voix reste possible.</p></li>
-<li><h3>Maquette</h3><p>Vous la voyez avant le développement. Retouches incluses jusqu'à la validation de la maquette, dans la limite prévue par la formule choisie.</p></li>
+<li><h3>Maquette</h3><p>Vous la voyez avant le développement et vous demandez vos retouches.</p></li>
 <li><h3>Construction</h3><p>Après votre accord écrit, le site est réalisé puis contrôlé. Vous le relisez.</p></li>
 <li><h3>Mise en ligne</h3><p>Le site est publié après votre relecture. Le délai est fixé au devis et court à réception de vos contenus et validations.</p></li>
 </ol>
-<div class="appel-ligne"><a class="bouton" href="projet.html">Remplir le questionnaire (5&nbsp;min)</a><p class="rassure">Sans engagement · Réponse sous 48 h · 100 % à distance</p></div>
+
 </div></section>
 
 <section id="pourquoi"><div class="bloc">
 <p class="sur">Comparer</p>
 <h2>Agence classique ou Vitrine Conseil ?</h2>
 <div class="tableau deux" tabindex="0" role="region" aria-label="Comparatif en deux colonnes"><table>
-<thead><tr><th scope="col"></th><th scope="col">Agence classique</th><th scope="col" class="nous">Vitrine Conseil</th></tr></thead><tbody><tr><th scope="row">Prix</th><td data-col="Agence classique">souvent sur devis</td><td class="nous" data-col="Vitrine Conseil">affiché : 550, 700 ou 1 200 € HT</td></tr><tr><th scope="row">Délai</th><td data-col="Agence classique">à vérifier sur le devis</td><td class="nous" data-col="Vitrine Conseil">fixé au devis, avant le démarrage</td></tr><tr><th scope="row">Maquette</th><td data-col="Agence classique">à vérifier sur le devis</td><td class="nous" data-col="Vitrine Conseil">avant le développement, retouches comprises selon la formule</td></tr><tr><th scope="row">Paiement</th><td data-col="Agence classique">à vérifier sur le devis</td><td class="nous" data-col="Vitrine Conseil">50 % à la signature du devis, 50 % avant la mise en ligne</td></tr><tr><th scope="row">Textes</th><td data-col="Agence classique">à vérifier sur le devis</td><td class="nous" data-col="Vitrine Conseil">Nous rédigeons les textes à partir de vos réponses au questionnaire ; vous validez tout.</td></tr><tr><th scope="row">Interlocuteur</th><td data-col="Agence classique">à vérifier sur le devis</td><td class="nous" data-col="Vitrine Conseil">un seul : le fondateur</td></tr><tr><th scope="row">Spécialité</th><td data-col="Agence classique">souvent généraliste</td><td class="nous" data-col="Vitrine Conseil">consultants, avocats et architectes d'intérieur</td></tr></tbody></table></div>
+<thead><tr><th scope="col"></th><th scope="col">Agence classique</th><th scope="col" class="nous">Vitrine Conseil</th></tr></thead><tbody><tr><th scope="row">Prix</th><td data-col="Agence classique">souvent sur devis</td><td class="nous" data-col="Vitrine Conseil">affiché : 550, 700 ou 1 200 € HT</td></tr><tr><th scope="row">Spécialité</th><td data-col="Agence classique">souvent généraliste</td><td class="nous" data-col="Vitrine Conseil">consultants, avocats et architectes d'intérieur</td></tr></tbody></table></div>
+<h3>Nos engagements écrits</h3><ul><li><strong>Délai</strong> : fixé au devis, avant le démarrage.</li><li><strong>Maquette</strong> : avant le développement, retouches comprises selon la formule.</li><li><strong>Paiement</strong> : 50 % à la signature du devis, 50 % avant la mise en ligne.</li><li><strong>Textes</strong> : rédigés par nous, validés par vous.</li><li><strong>Interlocuteur</strong> : un seul : le fondateur.</li></ul>
 <p class="legende">Les agences diffèrent : vérifiez chaque point sur le devis que vous recevez. <a href="cgv.html">Nos conditions de vente</a>.</p>
-<div class="appel-ligne"><a class="bouton" href="projet.html">Remplir le questionnaire (5&nbsp;min)</a><p class="rassure">Sans engagement · Réponse sous 48 h · 100 % à distance</p></div>
+
 </div></section>
 
 <section id="contenu"><div class="bloc">
@@ -225,20 +223,19 @@ b.addEventListener('click',()=>{v.muted=!v.muted;b.textContent=v.muted?'Activer 
 </div>
 <ul class="recus">
 <li>Les pages : 1, jusqu'à 5 ou jusqu'à 10 selon la formule</li>
-<li>Nous rédigeons les textes à partir de vos réponses au questionnaire ; vous validez tout.</li>
 <li>Une version lisible sur téléphone et sur ordinateur</li>
 <li>Le titre et la description de chaque page pour Google</li>
 <li>Les fichiers du site, listés au cadrage</li>
 <li>Les retouches : 1, 2 ou 3 révisions selon la formule</li>
 </ul>
 <p class="legende">Nom de domaine et hébergement : ils sont à la charge du client, précisé par écrit au cadrage.</p>
-<div class="appel-ligne"><a class="bouton" href="projet.html">Remplir le questionnaire (5&nbsp;min)</a><p class="rassure">Sans engagement · Réponse sous 48 h · 100 % à distance</p></div>
+
 </div></section>
 <section id="pour-vous"><div class="bloc">
 <p class="sur">Est-ce pour vous ?</p>
 <h2>Pour vous si, pas pour vous si</h2>
 <div class="pieces duo3"><article class="piece oui"><h3>Pour vous si</h3><ul><li>Vous êtes consultant, avocat ou architecte d'intérieur, à votre compte ou en petit cabinet.</li><li>Vous voulez que votre site amène à prendre rendez-vous.</li><li>Vous acceptez de répondre à des questions précises et de relire.</li></ul></article><article class="piece non"><h3>Pas pour vous si</h3><ul><li>Vous cherchez un site à 50 €.</li><li>Vous voulez une boutique en ligne.</li><li>Vous attendez une garantie de clients ou de position sur Google.</li></ul></article></div>
-<div class="appel-ligne"><a class="bouton" href="projet.html">Remplir le questionnaire (5&nbsp;min)</a><p class="rassure">Sans engagement · Réponse sous 48 h · 100 % à distance</p></div>
+
 </div></section>
 
 <section id="pilotes"><div class="bloc fiche">
@@ -247,17 +244,16 @@ b.addEventListener('click',()=>{v.muted=!v.muted;b.textContent=v.muted?'Activer 
 <p>Je recherche des professionnels indépendants (consultants en gestion, avocats ou architectes d'intérieur) qui n'ont pas encore de site, ou dont le site ne dit pas clairement ce qu'ils font et comment les contacter. Une condition : être vous-même le décideur de votre cabinet.</p>
 <p>Je réalise gratuitement la maquette de la page d'accueil de votre futur site, à partir de votre activité. En échange, je vous demande un témoignage honnête sur cette maquette. Si vous voulez ensuite le site complet, il est au tarif normal. Sinon, vous n'avez aucune obligation.</p>
 
-<p><a class="bouton" href="https://calendly.com/contact-takeifa/appel-decouverte" target="_blank" rel="noopener">Réserver un appel de 15&nbsp;minutes</a></p>
+<p><a class="lien" href="https://calendly.com/contact-takeifa/appel-decouverte" target="_blank" rel="noopener">Parler de l'offre pilote</a></p>
 </div></section>
 <section id="formules"><div class="bloc">
 <span class="sur">Formules</span>
 <h2>Trois formules, de 550 € à 1 200 € HT</h2>
 
 <div class="pieces">
-<article class="piece"><h3>Une page</h3><p style="font:700 2rem var(--titre)">550 € HT</p><ul><li>1 page</li><li>Textes rédigés</li><li>Version téléphone</li><li>Bouton de rendez-vous</li><li>Référencement de base : non inclus</li><li>Formulaire de contact : non inclus</li><li>1 révision</li><li>Délai : fixé au devis</li></ul><p><a class="bouton" href="projet.html">Remplir le questionnaire (5&nbsp;min)</a></p><p class="rassure">Sans engagement · Réponse sous 48 h · 100 % à distance</p></article><article class="piece" style="border-width:4px;box-shadow:8px 8px 0 var(--sauge)"><span class="main">Recommandé</span><h3>Vitrine</h3><p style="font:700 2rem var(--titre)">700 € HT</p><ul><li>Jusqu'à 5 pages</li><li>Textes rédigés</li><li>Version téléphone</li><li>Bouton de rendez-vous</li><li>Référencement de base : inclus</li><li>Formulaire de contact : inclus</li><li>2 révisions</li><li>Délai : fixé au devis</li></ul><p><a class="bouton" href="projet.html">Remplir le questionnaire (5&nbsp;min)</a></p><p class="rassure">Sans engagement · Réponse sous 48 h · 100 % à distance</p></article><article class="piece"><h3>Vitrine complète</h3><p style="font:700 2rem var(--titre)">1 200 € HT</p><ul><li>Jusqu'à 10 pages</li><li>Textes rédigés</li><li>Version téléphone</li><li>Bouton de rendez-vous</li><li>Référencement de base : inclus</li><li>Formulaire de contact : inclus</li><li>3 pages de références ou d'exemples de missions</li><li>Identité simple</li><li>3 révisions</li><li>Délai : fixé au devis</li></ul><p><a class="bouton" href="projet.html">Remplir le questionnaire (5&nbsp;min)</a></p><p class="rassure">Sans engagement · Réponse sous 48 h · 100 % à distance</p></article>
+<article class="piece"><h3>Une page</h3><p style="font:700 2rem var(--titre)">550 € HT</p><ul><li>1 page</li><li>Textes rédigés</li><li>Version téléphone</li><li>Bouton de rendez-vous</li><li>Référencement de base : non inclus</li><li>Formulaire de contact : non inclus</li><li>1 révision</li><li>Délai : fixé au devis</li></ul></article><article class="piece" style="border-width:4px;box-shadow:8px 8px 0 var(--sauge)"><span class="main">Recommandé</span><h3>Vitrine</h3><p style="font:700 2rem var(--titre)">700 € HT</p><ul><li>Jusqu'à 5 pages</li><li>Textes rédigés</li><li>Version téléphone</li><li>Bouton de rendez-vous</li><li>Référencement de base : inclus</li><li>Formulaire de contact : inclus</li><li>2 révisions</li><li>Délai : fixé au devis</li></ul></article><article class="piece"><h3>Vitrine complète</h3><p style="font:700 2rem var(--titre)">1 200 € HT</p><ul><li>Jusqu'à 10 pages</li><li>Textes rédigés</li><li>Version téléphone</li><li>Bouton de rendez-vous</li><li>Référencement de base : inclus</li><li>Formulaire de contact : inclus</li><li>3 pages de références ou d'exemples de missions</li><li>Identité simple</li><li>3 révisions</li><li>Délai : fixé au devis</li></ul></article>
 </div>
 <p class="legende">Prix en euros hors taxes. Règlement : 50 % à la signature du devis, 50 % avant la mise en ligne. <a href="cgv.html">Conditions générales de vente</a>.</p>
-<div class="garantie"><h3>Retouches de la maquette</h3><p>Retouches incluses jusqu'à la validation de la maquette, dans la limite prévue par la formule choisie.</p></div>
 <div class="appel-ligne"><a class="bouton" href="https://calendly.com/contact-takeifa/appel-decouverte" target="_blank" rel="noopener">Réserver un appel de 15&nbsp;minutes</a> <a class="bouton" style="background:transparent;color:inherit;border:2px solid currentColor" href="projet.html">Remplir le questionnaire (5&nbsp;min)</a></div>
 </div></section>
 <section id="qui"><div class="bloc qui">
@@ -269,7 +265,7 @@ b.addEventListener('click',()=>{v.muted=!v.muted;b.textContent=v.muted?'Activer 
 <p>Vitrine Conseil se lance&nbsp;: pas de grande équipe ni de longue liste de clients à afficher. Un interlocuteur, un cadrage écrit, un contrôle avant livraison.</p>
 <p class="main">Vous jugez sur le travail, pas sur les promesses.</p>
 </div>
-<div class="appel-ligne"><a class="bouton" href="projet.html">Remplir le questionnaire (5&nbsp;min)</a><p class="rassure">Sans engagement · Réponse sous 48 h · 100 % à distance</p></div>
+
 </div></section>
 <section id="questions"><div class="bloc fiche numeros">
 <p class="sur">Questions</p>
@@ -284,7 +280,7 @@ b.addEventListener('click',()=>{v.muted=!v.muted;b.textContent=v.muted?'Activer 
 <details><summary>Combien cela coûte-t-il ?</summary><div class="reponse"><p>Trois formules : une page à 550 € HT, Vitrine à 700 € HT (jusqu'à 5 pages), Vitrine complète à 1 200 € HT (jusqu'à 10 pages). Le périmètre est écrit avant le démarrage. Rien ne démarre sans votre accord.</p></div></details>
 <details><summary>Quand se fait le paiement ?</summary><div class="reponse"><p>Le règlement se fait en deux fois, par virement bancaire en euros : 50 % à la signature du devis, 50 % avant la mise en ligne. Le site n'est pas mis en ligne tant que le paiement n'est pas complet. Chaque virement porte le libellé « Facture N° … – Vitrine Conseil » ; les coordonnées bancaires sont communiquées sur la facture. Les retouches de la maquette sont décrites dans les <a href="cgv.html">conditions générales de vente</a>.</p></div></details>
 <details><summary>Combien de temps cela prend-il ?</summary><div class="reponse"><p>Le délai est fixé au devis, pour chaque formule. Il court à réception de vos contenus et de vos validations.</p></div></details>
-<details><summary>Je ne sais pas quoi écrire. Comment faire ?</summary><div class="reponse"><p>Le cadrage part de questions concrètes : votre activité, les personnes à qui vous vous adressez, l'objectif du site. Nous rédigeons les textes à partir de vos réponses au questionnaire ; vous validez tout.</p></div></details>
+<details><summary>Je ne sais pas quoi écrire. Comment faire ?</summary><div class="reponse"><p>Le cadrage part de questions concrètes : votre activité, les personnes à qui vous vous adressez, l'objectif du site. Vos réponses servent de base aux textes, que vous relisez.</p></div></details>
 <details><summary>L'hébergement, le nom de domaine et la maintenance sont-ils compris ?</summary><div class="reponse"><p>L'hébergement et le nom de domaine sont précisés au cadrage, par écrit, avant le démarrage. La maintenance n'est pas comprise, sauf accord écrit. Si vous avez déjà un nom de domaine ou un hébergement, signalez-le dès le premier échange.</p></div></details>
 <details><summary>Qu'est-ce que je reçois à la fin ?</summary><div class="reponse"><p>Vous recevez le site contrôlé : pages prévues, textes, liens et affichage sur téléphone et ordinateur sont vérifiés. La liste des éléments remis est fixée au cadrage et écrite avant le démarrage.</p></div></details>
 <details><summary>Ma profession encadre la communication. En tenez-vous compte ?</summary><div class="reponse"><p>Signalez au cadrage les règles et les contraintes qui vous concernent. La conformité réglementaire et la rédaction juridique ne sont pas comprises, sauf accord écrit. Vérifiez les règles propres à votre activité avant la publication.</p></div></details>
@@ -299,7 +295,7 @@ b.addEventListener('click',()=>{v.muted=!v.muted;b.textContent=v.muted?'Activer 
 <p class="grand">Vous êtes arrivé jusqu'ici. Parlons de votre site.</p>
 <p>Répondez à quelques questions sur votre activité. Vous recevez une réponse sous 48 h.</p>
 <a class="bouton" href="projet.html">Remplir le questionnaire (5&nbsp;min)</a>
-<p class="rassure">Sans engagement · Réponse sous 48 h · 100 % à distance</p>
+
 <p>Vous préférez en parler de vive voix&nbsp;? <a class="lien" style="color:inherit" id="agenda" href="https://calendly.com/contact-takeifa/appel-decouverte" target="_blank" rel="noopener">Réservez 15&nbsp;minutes</a></p>
 <p><a href="mailto:contact.takeifa@gmail.com?subject=Mon%20site">contact.takeifa@gmail.com</a></p>
 </div></section>
@@ -325,7 +321,7 @@ b.addEventListener('click',()=>{v.muted=!v.muted;b.textContent=v.muted?'Activer 
 <footer><div class="bloc">Vitrine Conseil · Travail 100 % à distance · Clients en France et en Europe · Horaires de Paris
 <p class="pied"><a href="#appel">Contact</a> · <a href="#qui">À propos</a> · <a href="mentions.html">Mentions légales</a> · <a href="confidentialite.html">Confidentialité</a> · <a href="cgv.html">CGV</a> · <a href="grille.html">La grille en 10 points</a></p>
 <p><a href="mailto:contact.takeifa@gmail.com">contact.takeifa@gmail.com</a></p></div></footer>
-<a class="bouton barre-appel" href="projet.html">Remplir le questionnaire (5&nbsp;min)</a>
+
 
 <script>
 const boutons=document.querySelectorAll('.bascule button');

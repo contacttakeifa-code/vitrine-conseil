@@ -1,0 +1,30 @@
+@font-face{font-family:Archivo;src:url(../ressources/polices/archivo.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Libre Franklin";src:url(../ressources/polices/libre-franklin.woff2) format("woff2");font-weight:100 900;font-display:swap}
+*{box-sizing:border-box}:root{color-scheme:light}
+body{margin:0;background:#fff;color:#1B1B1F;font:400 18px/1.6 "Libre Franklin",system-ui,sans-serif}
+.bandeau{background:#1B1B1F;color:#fff;font-size:14px;line-height:1.35;padding:8px 21px;text-align:center}.bandeau a{color:#fff}
+.w{max-width:1180px;margin:0 auto;padding-left:34px;padding-right:34px}
+.tete{display:flex;align-items:center;gap:8px 28px;flex-wrap:wrap;padding-top:21px;padding-bottom:21px}
+.nom{font:800 24px/1 Archivo,sans-serif;letter-spacing:-.02em;color:#1B1B1F;text-decoration:none;margin-right:auto}
+.tete nav{display:flex;flex-wrap:wrap;gap:0 28px;font-weight:500;font-size:16px}.tete nav a{color:#1B1B1F;text-decoration:none;padding:8px 0}.tete nav a:hover{text-decoration:underline}.tete nav a[aria-current]{color:#1F4FD8}
+h1,h2,h3{font-family:Archivo,sans-serif;font-weight:750;letter-spacing:-.025em;line-height:1.05;margin:0;text-wrap:balance}
+h1{font-size:76px;max-width:13.5ch}h1.moyen{font-size:58px;max-width:17ch}h2{font-size:42px;margin-bottom:21px}h3{font-size:23px;letter-spacing:-.01em;line-height:1.25;margin-bottom:8px}
+p{margin:0 0 13px;max-width:58ch}a{color:#1F4FD8;text-underline-offset:3px}
+.une{padding-top:55px;padding-bottom:55px}.chapo{font-size:21px;line-height:1.5;margin:28px 0 34px;max-width:46ch}
+.btn{display:inline-block;background:#1F4FD8;color:#fff;border-radius:99px;padding:16px 30px;font:600 17px/1.2 "Libre Franklin",sans-serif;text-decoration:none;border:0;cursor:pointer}.btn:hover{background:#173ca6;color:#fff}
+.jaune{background:#F2C230}.jaune .w{padding-top:55px;padding-bottom:55px}
+.frise{list-style:none;margin:34px 0 0;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:13px 0}
+.frise li{border-top:6px solid #1B1B1F;padding:13px 21px 0 0}.frise li.tr{grid-column:span 3}
+.frise b{display:block;font:750 21px/1.2 Archivo,sans-serif;margin-bottom:5px}.frise span{font-size:16px;line-height:1.45;display:block}
+.bande{padding-top:72px;padding-bottom:72px}
+.cols{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:34px 55px}
+.lien{display:block;padding:28px 0;border-top:2px solid #1B1B1F;text-decoration:none;color:#1B1B1F}.lien h3{font-size:29px}.lien:hover h3{color:#1F4FD8}.lien p{margin:0;color:#474c57}
+.sem{margin:0;display:grid;grid-template-columns:170px 1fr}.sem dt,.sem dd{margin:0;padding:18px 0;border-top:1px solid #c7c9cf}.sem dt{font:750 19px/1.4 Archivo,sans-serif}
+.non{background:#F1F2F5;padding:28px 34px;border-radius:21px}
+.net{margin:0;padding:0;list-style:none}.net li{padding:13px 0;border-top:1px solid #c7c9cf}
+label{display:block;font-weight:600;margin-bottom:8px}input,textarea,select{width:100%;font:inherit;padding:14px 18px;border:2px solid #1B1B1F;border-radius:14px;background:#fff;color:inherit;margin-bottom:21px}
+.etat{background:#F2C230;padding:13px 21px;border-radius:14px;margin-top:21px}
+.pied{border-top:2px solid #1B1B1F;font-size:15px;padding:28px 0}.pied p{max-width:none;margin:0;color:#474c57}
+:focus-visible{outline:3px solid #1F4FD8;outline-offset:3px}.bandeau :focus-visible{outline-color:#fff}
+@media(max-width:1023px){h1{font-size:56px}h1.moyen{font-size:44px}h2{font-size:34px}.frise{grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 0}.cols{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:699px){body{font-size:17px}.cols{gap:0}.w{padding-left:21px;padding-right:21px}h1{font-size:43px}h1.moyen{font-size:35px}h2{font-size:29px}.chapo{font-size:18px;margin:21px 0 28px}.une{padding-top:34px}.frise{grid-template-columns:minmax(0,1fr);gap:0}.frise li,.frise li.tr{grid-column:auto;border-top:0;border-left:6px solid #1B1B1F;padding:0 0 21px 18px}.bande{padding-top:55px;padding-bottom:55px}.sem{grid-template-columns:minmax(0,1fr)}.sem dd{border:0;padding-top:0}.sem dt{padding-bottom:3px}.tete nav{gap:0 18px;font-size:15px}.btn{display:block;text-align:center;width:100%}.non{padding:21px}}

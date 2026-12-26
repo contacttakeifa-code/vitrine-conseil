@@ -23,6 +23,7 @@ p{margin:0 0 13px;max-width:58ch}a{color:#1F4FD8;text-underline-offset:3px}
 .non{background:#F1F2F5;padding:28px 34px;border-radius:21px}
 .net{margin:0;padding:0;list-style:none}.net li{padding:13px 0;border-top:1px solid #c7c9cf}
 label{display:block;font-weight:600;margin-bottom:8px}input,textarea,select{width:100%;font:inherit;padding:14px 18px;border:2px solid #1B1B1F;border-radius:14px;background:#fff;color:inherit;margin-bottom:21px}
+.jaune .sem>*,.jaune .net li{border-color:rgba(27,27,31,.32)}
 .etat{background:#F2C230;padding:13px 21px;border-radius:14px;margin-top:21px}
 .pied{border-top:2px solid #1B1B1F;font-size:15px;padding:28px 0}.pied p{max-width:none;margin:0;color:#474c57}
 :focus-visible{outline:3px solid #1F4FD8;outline-offset:3px}.bandeau :focus-visible{outline-color:#fff}

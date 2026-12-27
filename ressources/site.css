@@ -97,7 +97,7 @@ thead th{border-top:0;font-weight:600;color:var(--gris);padding-bottom:var(--e2)
 .carte .btn{width:100%}
 .budget{gap:var(--e5) var(--e6);align-items:center}.budget h3{margin-top:var(--e4)}.budget h3:first-child{margin-top:0}
 .devis{background:#fff;border-radius:var(--r1);padding:var(--e4);box-shadow:var(--ombre)}
-.onglets{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));background:var(--brume);border-radius:var(--r1);padding:5px;margin-bottom:var(--e4)}
+.choisir{font:400 16px/1.4 var(--titre);color:var(--gris);margin-bottom:8px}.onglets{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));background:var(--brume);border-radius:var(--r1);padding:5px;margin-bottom:var(--e4)}
 .onglets button{all:unset;box-sizing:border-box;cursor:pointer;text-align:center;padding:11px 5px;min-height:44px;border-radius:3px;font:600 16px/1.3 var(--titre);color:var(--gris)}
 .onglets button[aria-pressed=true]{background:var(--nuit);color:#fff}.onglets button:focus-visible{outline:3px solid var(--ardoise);outline-offset:2px}
 .devis caption{text-align:left;font:650 19px/1.3 var(--titre);padding-bottom:var(--e2)}

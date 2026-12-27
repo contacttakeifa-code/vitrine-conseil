@@ -31,6 +31,9 @@ label{display:block;font-weight:500;margin-bottom:5px}input,textarea,select{widt
 :focus-visible{outline:3px solid #26231F;outline-offset:3px}.bandeau :focus-visible{outline-color:#fff}
 @media(max-width:1023px){h1{font-size:44px}h2{font-size:33px}.cols{grid-template-columns:minmax(0,1fr)}.suite4{grid-template-columns:repeat(2,minmax(0,1fr))}.zone{padding:55px 34px}}
 @media(max-width:699px){body{font-size:18px}.cols{gap:0}.tete{padding:13px 21px}.tete nav{gap:0 21px;font-size:17px}h1{font-size:35px}h2{font-size:29px}.une img{height:58vh;min-height:340px}.une .panneau{position:static;padding:28px 21px}.mur{display:block;padding:0}.mur>*{margin:0 0 8px}.mur .texte{padding:28px 21px}.zone{padding:55px 21px}.plans,.suite4,.fiche{grid-template-columns:minmax(0,1fr)}.fiche dd{border:0;padding-top:0}.fiche dt{padding-bottom:3px}.pied{padding:28px 21px}.btn{display:block;text-align:center}}
+
+/* bouton de rendez-vous en haut de chaque page */
+.tete nav{align-items:baseline}.tete nav a.rdv{background:#26231F;color:#fff;padding:9px 18px;border-color:#26231F}.tete nav a.rdv:hover{background:#5E564E}
 /* Effets sobres : apparition au défilement, image plein écran, boutons. Tout s'arrête si l'appareil demande moins d'animations.
    Site de l'agence, sites d'exemple et maquettes de clients utilisent ce même fichier. */
 @media screen and (prefers-reduced-motion:no-preference){

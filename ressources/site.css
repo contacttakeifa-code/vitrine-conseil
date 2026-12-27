@@ -191,6 +191,18 @@ input[type=text],input[type=email],input[type=url],textarea{width:100%;font:400 
 
 /* téléphone : l'étiquette passe sous l'aperçu, elle ne le cache plus */
 @media(max-width:699px){.haut .plaque{position:static;margin-top:var(--e2);padding:0;border:0;background:none;box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none}.haut .plaque small{display:inline;margin-left:8px;color:var(--gris)}}
+
+/* aperçu du 27/12 au soir : garanties sous le bouton, visage au dernier bouton */
+.haut>div:nth-child(1){grid-row:1;grid-column:1}.haut>div:nth-child(2){grid-row:1;grid-column:2}
+.gages{list-style:none;grid-row:2;grid-column:1/3;padding:var(--e3) 0 0;margin:0;border-top:1px solid var(--verre);display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 var(--e4);font:500 16px/1.4 var(--titre)}
+.haut h1{font-size:44px;font-size:clamp(33px,3.3vw,44px)}
+@media(max-width:1023px){.gages{grid-template-columns:repeat(2,minmax(0,1fr));grid-column:1}.haut>div:nth-child(2){grid-row:3;grid-column:1}}
+@media(max-width:699px){.gages{grid-template-columns:minmax(0,1fr);padding-top:var(--e2)}}
+.gages li{position:relative;margin:0;padding:8px 0 8px 29px}
+.gages li::before{content:"";position:absolute;left:3px;top:13px;width:13px;height:6px;border-left:2px solid var(--rouge);border-bottom:2px solid var(--rouge);transform:rotate(-45deg)}
+.moi-fin{display:flex;gap:var(--e3);align-items:center;margin-top:var(--e4)}
+.moi-fin img{width:89px;height:89px;border-radius:50%;object-fit:cover;object-position:50% 12%;flex:none}
+.moi-fin p{margin:0;font:400 17px/1.45 var(--titre);max-width:38ch}.moi-fin strong{color:#fff}
 /* Effets sobres : apparition au défilement, image plein écran, boutons. Tout s'arrête si l'appareil demande moins d'animations.
    Site de l'agence, sites d'exemple et maquettes de clients utilisent ce même fichier. */
 @media screen and (prefers-reduced-motion:no-preference){

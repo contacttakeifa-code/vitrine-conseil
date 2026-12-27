@@ -33,7 +33,7 @@
       var b = e.target.closest("button"); if (!b) return;
       courant.setAttribute("aria-pressed", "false"); b.setAttribute("aria-pressed", "true"); courant = b; placer(b);
       var n = b.dataset.ex, autre = $$(".exemple img").filter(function (i) { return i.src.indexOf("/" + n + ".webp") > 0; })[0];
-      img.src = "ressources/images/" + n + ".webp"; if (autre) { img.height = autre.getAttribute("height"); img.alt = autre.alt; }
+      img.srcset = "ressources/images/" + n + "-720.webp 720w, ressources/images/" + n + ".webp 1200w"; img.src = "ressources/images/" + n + ".webp"; if (autre) { img.height = autre.getAttribute("height"); img.alt = autre.alt; }
       lien.href = "demo-" + n + ".html"; lien.setAttribute("aria-label", "Ouvrir le site d'exemple " + b.dataset.t);
       plaque.firstChild.nodeValue = b.dataset.t; $("small", plaque).textContent = b.dataset.s;
     });

@@ -29,3 +29,24 @@ label{display:block;font-weight:600;margin-bottom:8px}input,textarea,select{widt
 :focus-visible{outline:3px solid #1F4FD8;outline-offset:3px}.bandeau :focus-visible{outline-color:#fff}
 @media(max-width:1023px){h1{font-size:56px}h1.moyen{font-size:44px}h2{font-size:34px}.frise{grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 0}.cols{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:699px){body{font-size:17px}.cols{gap:0}.w{padding-left:21px;padding-right:21px}h1{font-size:43px}h1.moyen{font-size:35px}h2{font-size:29px}.chapo{font-size:18px;margin:21px 0 28px}.une{padding-top:34px}.frise{grid-template-columns:minmax(0,1fr);gap:0}.frise li,.frise li.tr{grid-column:auto;border-top:0;border-left:6px solid #1B1B1F;padding:0 0 21px 18px}.bande{padding-top:55px;padding-bottom:55px}.sem{grid-template-columns:minmax(0,1fr)}.sem dd{border:0;padding-top:0}.sem dt{padding-bottom:3px}.tete nav{gap:0 18px;font-size:15px}.btn{display:block;text-align:center;width:100%}.non{padding:21px}}
+/* Effets sobres : apparition au défilement, image plein écran, boutons. Tout s'arrête si l'appareil demande moins d'animations.
+   Site de l'agence, sites d'exemple et maquettes de clients utilisent ce même fichier. */
+@media screen and (prefers-reduced-motion:no-preference){
+/* 1. Apparition : effets.js pose .fx sur ce qui est encore sous l'écran, puis .fx-vu. Sans JavaScript, tout reste visible. */
+.fx{opacity:0;transform:translateY(20px)}
+.fx-vu{opacity:1;transform:none;transition:opacity .55s cubic-bezier(.2,.7,.2,1) var(--fx-d,0s),transform .6s cubic-bezier(.2,.7,.2,1) var(--fx-d,0s)}
+/* 2. Image plein écran : elle recule très légèrement pendant la lecture */
+@supports (animation-timeline:view()){.plein>img{animation:fx-recul linear both;animation-timeline:view()}}
+.plein.ouverture>img{animation:fx-pose 1.8s cubic-bezier(.2,.7,.2,1) both;animation-timeline:auto}
+@keyframes fx-recul{from{transform:scale(1.09)}to{transform:scale(1)}}
+@keyframes fx-pose{from{transform:scale(1.05)}to{transform:scale(1)}}
+/* 3. Boutons (chaque site donne --btn-fond et --btn-plein) : le fond se remplit depuis la gauche, et le bouton s'enfonce sous le doigt */
+.btn{transition:background-size .3s cubic-bezier(.2,.7,.2,1),color .2s,transform .12s}
+.btn:active{transform:scale(.975)}
+}
+.plein{position:relative;isolation:isolate;overflow:hidden;overflow:clip;min-height:100vh;min-height:100svh}
+.plein>img{position:absolute;inset:0;z-index:-1;width:100%;height:100%;object-fit:cover}
+.btn{background-image:linear-gradient(var(--btn-plein),var(--btn-plein));background-repeat:no-repeat;background-size:0 100%}
+@media(hover:hover){.btn:hover:hover:hover{background-color:var(--btn-fond);background-image:linear-gradient(var(--btn-plein),var(--btn-plein));background-repeat:no-repeat;background-size:100% 100%}}
+.btn:focus-visible:focus-visible:focus-visible{background-image:linear-gradient(var(--btn-plein),var(--btn-plein));background-repeat:no-repeat;background-size:100% 100%}.btn.second:focus-visible{color:var(--btn-texte,#fff)}
+.btn{--btn-fond:#1F4FD8;--btn-plein:#173ca6}

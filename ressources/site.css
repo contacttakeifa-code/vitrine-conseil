@@ -54,7 +54,7 @@ strong,b{font-weight:650}
 .cadre figure{margin:0}
 .ecran{border-radius:var(--r2);overflow:hidden;box-shadow:var(--ombre);background:var(--brume);aspect-ratio:16/10.6;border:1px solid var(--verre)}
 .ecran img{width:100%;transition:transform 5s cubic-bezier(.35,0,.3,1)}
-.plaque{position:absolute;right:-21px;bottom:34px;padding:13px 21px;border-radius:var(--r1);color:var(--nuit);background:#ffffffc4;border:1px solid #ffffffe0;-webkit-backdrop-filter:blur(13px) saturate(1.4);backdrop-filter:blur(13px) saturate(1.4);box-shadow:0 13px 34px -13px #0F243366;font:650 17px/1.35 var(--titre)}
+.plaque{position:absolute;right:-21px;bottom:34px;padding:13px 21px;border-radius:var(--r1);color:var(--nuit);background:#fff;border:1px solid #ffffffe0;box-shadow:0 13px 34px -13px #0F243366;font:650 17px/1.35 var(--titre)}
 .plaque small{display:block;font:400 15px/1.4 var(--titre)}
 @supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.plaque{background:#fff}}
 @media(hover:hover){.defile:hover img,.defile:focus-visible img{transform:translateY(calc(-100% + var(--h,420px)))}}
@@ -177,6 +177,37 @@ input[type=text],input[type=email],input[type=url],textarea{width:100%;font:400 
 .legal table,.legal tbody,.legal tr,.legal th,.legal td{display:block}.legal thead{position:absolute;left:-9999px}.legal th,.legal td{border:0;padding:0 0 5px}.legal tr{border-top:1px solid var(--verre);padding:13px 0}.legal td::before{content:attr(data-col) " : ";font-weight:650}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
 @media(max-width:699px){.pied>div{padding:var(--e5) var(--e3)}.portrait{margin-bottom:var(--e2)}}
-@media(max-width:1023px){.cartes{grid-template-columns:minmax(0,1fr);max-width:560px;margin-left:auto;margin-right:auto}.carte{margin:0}.carte.moi{order:-1;padding-bottom:var(--e4)}.pour{min-height:0}.duo.egal.budget{grid-template-columns:minmax(0,1fr);gap:var(--e5)}}
+@media(max-width:1023px){.cartes{grid-template-columns:minmax(0,1fr);max-width:560px;margin-left:auto;margin-right:auto}.carte{margin:0}.carte.moi{padding-bottom:var(--e4)}.pour{min-height:0}.duo.egal.budget{grid-template-columns:minmax(0,1fr);gap:var(--e5)}}
 @media(max-width:699px){.carte,.carte.moi,.devis{padding:var(--e3)}.cartes{margin-top:var(--e4)}.coin{right:13px;bottom:13px}.poser{width:55px;height:55px;padding:0;border-radius:50%;justify-content:center;gap:0;font-size:0}.onglets button{font-size:15px}.devis table{font-size:15px}.pied{padding-bottom:55px}}
 @media print{.coin{display:none}}
+
+/* étape plein écran de l'accueil : le texte se lit sur un aplat, jamais sur l'image */
+.horizon.plein{display:flex;align-items:center;background:#4b443c}.horizon.plein>.bloc{width:100%}
+.horizon.plein .exemple>div:first-child{background:#E2E0DC;padding:var(--e4);border-radius:var(--r2)}
+.btn{--btn-fond:var(--rouge);--btn-plein:var(--rouge-2)}.btn.second{--btn-fond:transparent;--btn-plein:var(--nuit)}.sombre .btn.second{--btn-plein:#fff;--btn-texte:var(--nuit)}
+.legende{position:absolute;right:13px;top:13px;font:500 14px/1 var(--titre);background:#E2E0DC;color:#26231F;padding:8px 11px;border-radius:var(--r1)}
+.pilote{display:flex;align-items:center;justify-content:space-between;gap:var(--e3) var(--e5);flex-wrap:wrap}.pilote p{flex:1 1 280px;min-width:0;margin:0;font-size:21px;line-height:1.45;max-width:46ch}
+@media(max-width:699px){.pilote p{font-size:18px;max-width:none}.pilote .btn{width:100%}}
+
+/* téléphone : l'étiquette passe sous l'aperçu, elle ne le cache plus */
+@media(max-width:699px){.haut .plaque{position:static;margin-top:var(--e2);padding:0;border:0;background:none;box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none}.haut .plaque small{display:inline;margin-left:8px;color:var(--gris)}}
+/* Effets sobres : apparition au défilement, image plein écran, boutons. Tout s'arrête si l'appareil demande moins d'animations.
+   Site de l'agence, sites d'exemple et maquettes de clients utilisent ce même fichier. */
+@media screen and (prefers-reduced-motion:no-preference){
+/* 1. Apparition : effets.js pose .fx sur ce qui est encore sous l'écran, puis .fx-vu. Sans JavaScript, tout reste visible. */
+.fx{opacity:0;transform:translateY(20px)}
+.fx-vu{opacity:1;transform:none;transition:opacity .55s cubic-bezier(.2,.7,.2,1) var(--fx-d,0s),transform .6s cubic-bezier(.2,.7,.2,1) var(--fx-d,0s)}
+/* 2. Image plein écran : elle recule très légèrement pendant la lecture */
+@supports (animation-timeline:view()){.plein>img{animation:fx-recul linear both;animation-timeline:view()}}
+.plein.ouverture>img{animation:fx-pose 1.8s cubic-bezier(.2,.7,.2,1) both;animation-timeline:auto}
+@keyframes fx-recul{from{transform:scale(1.09)}to{transform:scale(1)}}
+@keyframes fx-pose{from{transform:scale(1.05)}to{transform:scale(1)}}
+/* 3. Boutons (chaque site donne --btn-fond et --btn-plein) : le fond se remplit depuis la gauche, et le bouton s'enfonce sous le doigt */
+.btn{transition:background-size .3s cubic-bezier(.2,.7,.2,1),color .2s,transform .12s}
+.btn:active{transform:scale(.975)}
+}
+.plein{position:relative;isolation:isolate;overflow:hidden;overflow:clip;min-height:100vh;min-height:100svh}
+.plein>img{position:absolute;inset:0;z-index:-1;width:100%;height:100%;object-fit:cover}
+.btn{background-image:linear-gradient(var(--btn-plein),var(--btn-plein));background-repeat:no-repeat;background-size:0 100%}
+@media(hover:hover){.btn:hover:hover:hover{background-color:var(--btn-fond);background-image:linear-gradient(var(--btn-plein),var(--btn-plein));background-repeat:no-repeat;background-size:100% 100%}}
+.btn:focus-visible:focus-visible:focus-visible{background-image:linear-gradient(var(--btn-plein),var(--btn-plein));background-repeat:no-repeat;background-size:100% 100%}.btn.second:focus-visible{color:var(--btn-texte,#fff)}

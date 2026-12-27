@@ -105,8 +105,9 @@
     if (bas && window.IntersectionObserver) new IntersectionObserver(function (x) { if (volet.hidden) poser.hidden = x[0].isIntersecting; }).observe(bas);
 
     var vu = true; try { vu = !!localStorage.getItem("vc-rappel"); } catch (e) { vu = true; }
-    if (!vu && $(".haut")) {
-      var secondes = 0, loin = 0, bouge = Date.now(), fini = false;
+    var voir = /[?&]voir=rappel(&|$)/.test(location.search); /* pour contrôler la fenêtre sans attendre */
+    if ((!vu || voir) && $(".haut")) {
+      var secondes = voir ? 44 : 0, loin = voir ? 1 : 0, bouge = Date.now(), fini = false;
       window.addEventListener("scroll", function () { bouge = Date.now(); loin = Math.max(loin, (window.scrollY + window.innerHeight) / document.documentElement.scrollHeight); }, { passive: true });
       document.addEventListener("click", function (e) { if (e.target.closest("a[href*='projet.html'],.poser")) fini = true; if (e.target.closest("a[href*='calendly.com']")) fini = true; });
       var h = setInterval(function () {

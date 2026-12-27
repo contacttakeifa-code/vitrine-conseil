@@ -178,5 +178,5 @@ input[type=text],input[type=email],input[type=url],textarea{width:100%;font:400 
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
 @media(max-width:699px){.pied>div{padding:var(--e5) var(--e3)}.portrait{margin-bottom:var(--e2)}}
 @media(max-width:1023px){.cartes{grid-template-columns:minmax(0,1fr);max-width:560px;margin-left:auto;margin-right:auto}.carte{margin:0}.carte.moi{order:-1;padding-bottom:var(--e4)}.pour{min-height:0}.duo.egal.budget{grid-template-columns:minmax(0,1fr);gap:var(--e5)}}
-@media(max-width:699px){.carte,.carte.moi,.devis{padding:var(--e3)}.cartes{margin-top:var(--e4)}.coin{right:13px;bottom:13px}.poser{min-height:47px;padding:8px 17px;font-size:15px}.onglets button{font-size:15px}.devis table{font-size:15px}.pied{padding-bottom:55px}}
+@media(max-width:699px){.carte,.carte.moi,.devis{padding:var(--e3)}.cartes{margin-top:var(--e4)}.coin{right:13px;bottom:13px}.poser{width:55px;height:55px;padding:0;border-radius:50%;justify-content:center;gap:0;font-size:0}.onglets button{font-size:15px}.devis table{font-size:15px}.pied{padding-bottom:55px}}
 @media print{.coin{display:none}}

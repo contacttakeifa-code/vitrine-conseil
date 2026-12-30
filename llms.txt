@@ -1,0 +1,26 @@
+# Vitrine Conseil
+
+> Sites vitrines pour avocats, architectes d'intérieur et consultants francophones. Textes rédigés pour le métier, prix fixe, nom de domaine et hébergement compris un an.
+
+Vitrine Conseil est le nom commercial d'Aubin Amoussou. Il crée des sites professionnels simples, à distance, aux horaires de Paris. Contact : contact.takeifa@gmail.com
+
+Formules : 550 € HT (une page), 700 € HT (jusqu'à 5 pages), 1 200 € HT (jusqu'à 10 pages). Maquette en 3 jours, site en 7 jours, dès réception des réponses. Aucun avis client n'est publié.
+
+Le site ne promet ni clients ni position dans Google. Les pages d'exemple (Cabinets Valmont, Kora Stratégie, Studio Horizon) présentent des entreprises fictives.
+
+## Pages principales
+
+- [Accueil](https://contacttakeifa-code.github.io/vitrine-conseil/) : offre, méthode, tarifs, exemples
+- [Site internet pour avocat](https://contacttakeifa-code.github.io/vitrine-conseil/avocats/) : contenu d'un site de cabinet, prix, limites déontologiques
+- [Site internet d'avocat et déontologie](https://contacttakeifa-code.github.io/vitrine-conseil/avocats/site-internet-deontologie/) : 7 points du RIN, avec les textes officiels
+- [Site internet pour architecte d'intérieur](https://contacttakeifa-code.github.io/vitrine-conseil/architectes-interieur/) : fiches projet, mission, images, formulaire
+- [Site internet pour consultant](https://contacttakeifa-code.github.io/vitrine-conseil/consultants/) : offre claire, missions, confidentialité
+- [Faut-il refaire son site ? 10 points](https://contacttakeifa-code.github.io/vitrine-conseil/grille.html) : grille de contrôle gratuite
+
+## Optional
+
+- [Offre pilote](https://contacttakeifa-code.github.io/vitrine-conseil/offre-pilote/) : maquette de page d'accueil offerte, page non indexée
+- [Décrire mon projet](https://contacttakeifa-code.github.io/vitrine-conseil/projet.html) : questionnaire écrit, page non indexée
+- [Mentions légales](https://contacttakeifa-code.github.io/vitrine-conseil/mentions.html)
+- [Conditions de vente](https://contacttakeifa-code.github.io/vitrine-conseil/cgv.html)
+- [Confidentialité](https://contacttakeifa-code.github.io/vitrine-conseil/confidentialite.html)
